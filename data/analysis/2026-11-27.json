@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-27",
+  "projects": [
+    {
+      "difficulty": 4,
+      "expansion": "開放觀眾加入第四個 agent；做成廣播劇版本",
+      "fit": "可投 Ligeti Center、Sónar+D KNOWCASE 這類聲音科技徵件",
+      "monetization": "展演費、委託創作、工作坊",
+      "mvp": "兩個 agent 用 OSC 改同一個 8 小節 loop，並投影出決策紀錄",
+      "name": "Agent 樂團的公開排練",
+      "pitch": "三個各有聲音性格的 agent 在開源 DAW（MAGDA）裡協作編曲，觀眾即時看到它們互相提案、否決、改版，最後由你決定定稿。",
+      "risk": "現場延遲與失控；要準備降級模式",
+      "scale": "小型展演／駐村",
+      "stack": "MAGDA 或 REAPER + OSC、LLM API、TouchDesigner 視覺化",
+      "time": "8–10 週"
+    },
+    {
+      "difficulty": 4,
+      "expansion": "社群分享預設集、付費訂製",
+      "fit": "結合你的聲音判斷與程式能力",
+      "monetization": "單次購買外掛包＋訂閱生成次數",
+      "mvp": "只支援 Faust 濾波器和調變，網頁就能試聽",
+      "name": "外掛規格翻譯 Agent",
+      "pitch": "用口語描述想要的效果（例如「像老式卡帶的飄移，但只動高頻」），agent 就產生可以編譯的 JUCE／Faust 外掛和預設集。",
+      "risk": "Suno Studio 已有類似功能，要用品質和小眾風格做出區隔",
+      "scale": "個人 SaaS／素材商店",
+      "stack": "Faust 或 JUCE、LLM、CI 編譯、Gumroad",
+      "time": "6–8 週"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "串接發行商、比賽報名系統",
+      "fit": "《AI 基本法》上路後，徵件與發行都會要求揭露",
+      "monetization": "單次付費、工作室方案",
+      "mvp": "以問卷加工程檔名產出中英文揭露聲明",
+      "name": "AI 音樂揭露標籤產生器",
+      "pitch": "上傳作品與工程檔，agent 整理哪些段落用了哪些 AI 工具，產出給平台、比賽和補助案用的揭露聲明。",
+      "risk": "規範還在變，要持續更新",
+      "scale": "工具／B2B 小單",
+      "stack": "Next.js、LLM、DAW 專案檔解析（.als、.flp metadata）",
+      "time": "3–4 週"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "多關卡、空間音訊、Steam 版",
+      "fit": "可投 Taipei Game Show、MAGFest、itch.io jam",
+      "monetization": "itch.io 付費、展會曝光後接案",
+      "mvp": "一個房間、三種聲音線索、agent 依錯誤次數調整提示",
+      "name": "會回話的聲景遊戲關卡",
+      "pitch": "一個網頁遊戲關卡，環境聲由 agent 依玩家行為即時改寫，玩家要靠聽覺解謎。",
+      "risk": "LLM 延遲；聲音邏輯可以先用規則寫死",
+      "scale": "獨立遊戲 demo",
+      "stack": "Three.js 或 WebGPU、Web Audio、Tone.js、小型 LLM",
+      "time": "6 週"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "多語、與藝術行政接案者合作",
+      "fit": "直接沿用你現有的雷達資料與流程",
+      "monetization": "月費訂閱、申請文字潤稿加購",
+      "mvp": "10 位內測用戶，每週一封個人化信件",
+      "name": "徵件截止雷達 Agent（給創作者的付費版）",
+      "pitch": "把這個雷達做成給別人用的服務：使用者輸入領域和作品集，agent 每週挑出適合的徵件並先草擬申請文字。",
+      "risk": "資料要準確，日期必須能查證",
+      "scale": "訂閱制小型 SaaS",
+      "stack": "Next.js、Vercel、排程、LLM、Email",
+      "time": "4–6 週"
+    }
+  ],
+  "summary": "音樂 AI 正從「一鍵生成整首歌」轉成「在 DAW 裡聽指令的 agent」：Suno Studio 2.0、Splice AI DAW、FL Studio agent 接連推出，開源的 MAGDA 也跟上。創作者的優勢不再是會不會生成，而是能不能設計 agent 的工作流程、聲音判斷與交付規格。台灣《人工智慧基本法》上路後，文化科技補助與版權揭露也會跟著調整。",
+  "trends": [
+    {
+      "note": "Suno Studio 2.0 的助理可以操作專案、生成外掛；FL Studio 也開放用 agent 控制軟體。",
+      "title": "DAW 內建 agent 成為主流",
+      "url": "https://www.musicradar.com/music-tech/sunos-studio-2-0-adds-an-ai-chatbot-that-can-control-your-project-transform-sounds-and-generate-custom-plugins"
+    },
+    {
+      "note": "Splice 推出 AI DAW，把素材庫和生成工具綁在一起，版權歸屬仍不清楚。",
+      "title": "取樣平台做自己的 AI DAW",
+      "url": "https://www.musicradar.com/music-tech/splices-new-ai-daw-feels-like-a-cheat-code-for-music-production-but-it-left-us-with-one-big-question"
+    },
+    {
+      "note": "MAGDA v0.9.0 免費開源，可以拿來做 agent 操作音樂軟體的實驗平台。",
+      "title": "開源 AI DAW 出現",
+      "url": "https://www.kvraudio.com/forum/viewtopic.php?p=9233572"
+    },
+    {
+      "note": "11 月的產業簡報集中在 agent 的安全性、開發工具和 2027 年的信任機制。",
+      "title": "企業 agent 走向「信任」議題",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-enterprise-adoption-development-tools-and-trust-in-2027"
+    },
+    {
+      "note": "遊戲開發重點轉向更聰明的系統與 NPC 行為，聲音互動的需求跟著增加。",
+      "title": "UE5 遊戲從變大轉向變聰明",
+      "url": "https://www.creativebloq.com/3d/video-game-design/unreal-engine-5-games-arent-getting-bigger-anymore-theyre-getting-smarter"
+    },
+    {
+      "note": "法律框架確立，後續子法與文化部門的 AI 補助、揭露規範值得追蹤。",
+      "title": "台灣《人工智慧基本法》三讀",
+      "url": "https://udn.com/news/story/7238/9223381"
+    }
+  ]
+}

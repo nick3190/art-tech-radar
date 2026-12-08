@@ -1,27 +1,2096 @@
 [
-{"id":"ex-sakamoto-tfam-2026","category":"exhibition","fields":["sound","music","newmedia"],"title":"坂本龍一｜觀音．聽時","org":"臺北市立美術館","place":"台北","start":"2026-10-31","summary":"坂本龍一 2000 年代後跨足聲音、影像與裝置的大型回顧，七組大型裝置與 1999 年歌劇《LIFE》檔案，含與高谷史郎、真鍋大度、Carsten Nicolai 的合作。閉展日待確認。","url":"https://www.marieclaire.com.tw/lifestyle/art/96853","source":"美麗佳人","tags":["聲音藝術","裝置"],"added":"2026-11-20","status":"verify"},
-{"id":"ex-manabe-tcam-2026","category":"exhibition","fields":["newmedia","ai","sound"],"title":"真鍋大度個展「關係時態—超越模擬的生命形式」","org":"臺中市立美術館","place":"台中","start":"2026-10-03","end":"2027-01-03","summary":"真鍋大度海外首次大型個展，三件新作：人工生命、15 個 AI 代理人、果蠅神經連結資料生成聲光。全票 100 元。","url":"https://city.gvm.com.tw/article/133474","source":"遠見城市","tags":["AI","聲光","即時運算"],"added":"2026-11-20","status":"open"},
-{"id":"ex-botto-huashan-2026","category":"exhibition","fields":["ai","newmedia"],"title":"Botto《藝術家正在輸入》","org":"華山1914文創園區","place":"台北・華山主入口戶外 LED","start":"2026-11-02","end":"2027-01-25","summary":"去中心化 AI 藝術家 Botto 戶外 LED 展出，策展人 Eleonora Brizi。","url":"https://www.thenewslens.com/article/270898","source":"關鍵評論網","tags":["AI藝術","公共螢幕"],"added":"2026-11-20","status":"open"},
-{"id":"ex-tainan-biennial-2026","category":"exhibition","fields":["art"],"title":"首屆台南藝術雙年展","org":"臺南市美術館等","place":"台南・32 處核心及衛星展區","start":"2026-10-31","end":"2027-03-01","summary":"以城市地圖串聯 32 處展區的首屆雙年展。","url":"https://www.bella.tw/articles/movies&culture/60919/2026-november-exhibitions-taiwan-art-guide","source":"Bella儂儂","tags":["雙年展"],"added":"2026-11-20","status":"open"},
-{"id":"ex-aamurakami-chinmei","category":"exhibition","fields":["newmedia","art"],"title":"A.A. Murakami《After the Rain》","org":"勤美術館","place":"台中","summary":"東京藝術團隊 A.A. Murakami 首度來台，泡泡樹沉浸式裝置。展期待確認。","url":"https://www.bella.tw/articles/movies&culture/60919/2026-november-exhibitions-taiwan-art-guide","source":"Bella儂儂","tags":["沉浸式","裝置"],"added":"2026-11-20","status":"verify"},
-{"id":"oc-currents-2027","category":"opencall","fields":["newmedia"],"title":"CURRENTS 2027 Art & Technology Festival 徵件","org":"CURRENTS New Media","place":"美國 Santa Fe","deadline":"2026-12-08","summary":"年度藝術科技節，展期 2027/6/11–6/20。報名費單件 30 美元、多件每件 25 美元。","url":"https://arts.ca.gov/?p=69910","source":"California Arts Council","tags":["國際","新媒體"],"added":"2026-11-20","status":"open"},
-{"id":"oc-emaf-2027","category":"opencall","fields":["newmedia","art"],"title":"European Media Art Festival 2027 國際徵件","org":"EMAF","place":"德國 Osnabrück","deadline":"2026-12-15","summary":"徵影片、裝置、Expanded 單元。免費報名，收滿 2,200 件即提前截止。","url":"https://www.artrabbit.com/artist-opportunities/2026/december/european-media-art-festival-emaf-2027-international-open-call","source":"ArtRabbit","tags":["國際","影像","裝置","免費"],"added":"2026-11-20","status":"open"},
-{"id":"oc-are-2027","category":"opencall","fields":["newmedia"],"title":"ARE 2027 Open Call","org":"Universidade Lusófona／WIRE by FilmEU","place":"葡萄牙 里斯本","deadline":"2026-12-13","summary":"開放聯盟外申請者，部分展位保留給 WIRE 內部研究計畫。2027 年 1 月通知結果。","url":"https://www.ulusofona.pt/en/news/are-2027-open-call","source":"Lusófona","tags":["國際","展覽"],"added":"2026-11-20","status":"open"},
-{"id":"oc-haodixia-2026","category":"opencall","fields":["art"],"title":"好地下藝術空間 2026 OPEN CALL","org":"好地下藝術空間","place":"台灣","deadline":"2026-12-16","summary":"非池中藝術網徵件列表收錄，細節請見原公告。","url":"https://artemperor.tw/resources/982","source":"非池中藝術網","tags":["台灣","展覽"],"added":"2026-11-20","status":"verify"},
-{"id":"oc-moc-techart-grant","category":"opencall","fields":["newmedia","sound","ai"],"title":"文化部 科技藝術創作發展補助","org":"文化部","place":"台灣","summary":"常態競爭型補助，每案上限新台幣 500 萬元，可提一年或兩年計畫；重視國際展演合作。互動、感測、沉浸投影、聲音、AI 皆屬範圍。下一期收件日待確認。","url":"https://cdd.stust.edu.tw/Sysid/cdd/files/attachfile/guid/s_32021_1f07fcc1-9c0f-435b-bba6-f5feb2dac7d0/1141107%20科技藝術創作發展補助計畫要點.pdf","source":"文化部作業要點","tags":["補助","台灣"],"added":"2026-11-20","status":"verify"},
-{"id":"rs-archa-prague","category":"residency","fields":["art"],"title":"阿庫斯駐地：2027 夏季及 2028 冬季短期駐村","org":"Archa","place":"捷克 布拉格","deadline":"2026-12-16","summary":"支援藝術實驗與研究，對象涵蓋不同職涯階段。","url":"https://artres.moc.gov.tw/zh/front/index","source":"藝術進駐網","tags":["國際","短期"],"added":"2026-11-20","status":"open"},
-{"id":"rs-spacemoor-keelung","category":"residency","fields":["art"],"title":"永晝海濱美術館 Space Moor：展覽銷售／駐港創作 Open Call","org":"星濱山","place":"基隆","deadline":"2026-12-31","summary":"鼓勵連結基隆海港，不限領域與媒材。","url":"https://artres.moc.gov.tw/zh/calls/content/ff80818198faf3a2019908590e4f0008","source":"藝術進駐網","tags":["台灣","在地"],"added":"2026-11-20","status":"open"},
-{"id":"rs-corazon-argentina","category":"residency","fields":["sound","art"],"title":"柯拉松．心藝村 Residencia Corazón","org":"Residencia Corazón","place":"阿根廷 拉普拉塔","deadline":"2026-12-31","summary":"成立逾 20 年，收藝術家、作家、攝影師、策展人，強調聲音與創作旅程。","url":"https://artres.moc.gov.tw/zh/calls/list","source":"藝術進駐網","tags":["國際","聲音"],"added":"2026-11-20","status":"open"},
-{"id":"rs-farm-studio-india","category":"residency","fields":["art"],"title":"2027 農場工作室國際藝術駐村","org":"Farm Studio／Hinge Arts Space","place":"印度 西羅希","deadline":"2026-12-01","summary":"拉賈斯坦鄉村，提供室內工作室、沙漠農場戶外場地與 Andore 村空間。","url":"https://artres.moc.gov.tw/zh/front/index","source":"藝術進駐網","tags":["國際"],"added":"2026-11-20","status":"open"},
-{"id":"rs-futures-of-listening","category":"residency","fields":["sound","music","game"],"title":"Worlding Narratives: Roaming Sound Space","org":"Futures of Listening × 4DSOUND","place":"荷蘭 阿姆斯特丹","start":"2027-01","end":"2027-03","summary":"研究非線性聲音敘事的互動聆聽體驗，歡迎媒體／聲音藝術家、作曲、田野錄音、遊戲聲音設計。截止日待確認。","url":"https://fiber.homerun.co/artist-residency-worlding-narratives","source":"Fiber","tags":["聲音","空間音響"],"added":"2026-11-20","status":"verify"},
-{"id":"rs-soulangh-2027-result","category":"residency","fields":["art"],"title":"2027 蕭壠國際藝術村 駐村甄選結果公告","org":"蕭壠文化園區","place":"台南 佳里","summary":"結果公佈日為 2026-11-20。進駐期 2027/3/1–10/30（暫定）。有申請者請查官網與信箱。","url":"https://artemperor.tw/resources/982","source":"非池中藝術網","tags":["台灣","結果公告"],"added":"2026-11-20","status":"open"},
-{"id":"job-104-unreal-ta","category":"job","fields":["game","ai"],"title":"【AI虛擬人】(資深) Unreal Technical Artist","org":"104 人力銀行刊登","place":"台灣","summary":"AI 虛擬人方向的 Unreal 技術美術職缺。刊登日與是否仍開放待確認。","url":"https://www.104.com.tw/job/7nrz7","source":"104","tags":["Unreal","技術美術","虛擬人"],"added":"2026-11-20","status":"verify"},
-{"id":"job-corma-planner","category":"job","fields":["newmedia"],"title":"互動科技企劃助理","org":"Corma 科碼新媒體","place":"台灣","summary":"企劃資料蒐集、授權聯繫、提案簡報、社群執行。最後更新 2026-07-01，可能已關閉。","url":"https://www.yourator.co/companies/Corma/jobs/47318","source":"Yourator","tags":["企劃","互動科技"],"added":"2026-11-20","status":"verify"},
-{"id":"job-amnh-sr-ct","category":"job","fields":["newmedia"],"title":"Senior Creative Technologist","org":"American Museum of Natural History","place":"美國 紐約","summary":"參與媒體裝置從提案到建置，整合互動技術進展覽。截止日待確認。","url":"https://www.academicjobs.com/university-jobs/senior-creative-technologist-new-york-new-york/462092","source":"AcademicJobs","tags":["博物館","Creative Technologist"],"added":"2026-11-20","status":"verify"},
-{"id":"job-csc-museum-tech","category":"job","fields":["newmedia","game"],"title":"Museum Technology Specialist","org":"California Science Center","place":"美國 洛杉磯","summary":"工具：Unity、TouchDesigner、Unreal、Arduino、BrightSign、Raspberry Pi、Python。背景：互動媒體、沉浸式體驗。截止日待確認。","url":"https://careers.culturalheritage.org/job/museum-technology-specialist/79170257","source":"AIC Career Center","tags":["TouchDesigner","Unity","博物館"],"added":"2026-11-20","status":"verify"},
-{"id":"in-arttaipei-2026-wrap","category":"industry","fields":["art"],"title":"ART TAIPEI 2026 落幕：新世代藏家崛起","org":"中華民國畫廊協會","place":"台北世貿一館","summary":"購藏觀眾中觀展資歷一年以下者，從 2023 年 10.9% 升至 2026 年 20.8%；資歷 5 年以上者連續 4 年占購藏人群逾五成。","url":"https://www.cna.com.tw/postwrite/chi/448807","source":"中央社訊息平台 2026-11-03","tags":["藝術市場","藝博會"],"added":"2026-11-20","status":"open"},
-{"id":"in-taga-art-tech-2026","category":"industry","fields":["art","ai"],"title":"畫廊協會定調 2026 為「藝術與科技共生」年","org":"中華民國畫廊協會","place":"台灣","summary":"「One Anchor One Lab」策略：官網與線上展廳導入 AI 檢索、與工研院合作；ART TAIPEI 首度攜手 COMPUTEX 展數位藝術；台中藝博移師台中國際會展中心。","url":"https://www.taiwannews.com.tw/zh/news/6294867","source":"台灣英文新聞","tags":["藝術市場","AI"],"added":"2026-11-20","status":"open"},
-{"id":"in-clab-transdim-forum","category":"industry","fields":["newmedia"],"title":"2026 跨維科技藝術論壇：科藝人才培育與國際機構趨勢","org":"C-LAB × 工研院","place":"台北 空總","summary":"10/16 舉辦。巴黎美院數位基地、UQAM、RMIT 越南講者談 Live Coding 教學、XR 敘事與數位文化永續。","url":"https://www.cna.com.tw/postwrite/chi/446809","source":"中央社訊息平台","tags":["人才培育","XR","論壇"],"added":"2026-11-20","status":"open"},
-{"id":"in-clab-new-theatre","category":"industry","fields":["newmedia"],"title":"C-LAB 新劇場標案：5,000 萬元、以 2026 年底前啟用為原則","org":"C-LAB","place":"台北 空總北草坪","summary":"徵選團隊規劃設計及製作，總預算新台幣 5,000 萬元（含稅），以 2026-12-31 前啟用為原則。","url":"https://open-call.clab.org.tw/template/aset-2026/assets/files/徵件簡章.pdf","source":"C-LAB 徵件簡章","tags":["場館","基礎建設"],"added":"2026-11-20","status":"open"},
-{"id":"in-creative-tech-roles","category":"industry","fields":["newmedia","ai"],"title":"Creative Technologist 成為 2026 高薪新興創意職位","org":"Creativepool","place":"國際","summary":"產業評論：工具迭代太快，能把技術轉成商業與文化上可用成果的人更有價值。","url":"https://creativepool.com/someone/news/the-best-paid-emerging-creative-roles-in-2026-from-creative-technologist-to-ai-product-manager.34689","source":"Creativepool","tags":["職涯","趨勢"],"added":"2026-11-20","status":"open"}
+  {
+    "id": "ex-sakamoto-tfam-2026",
+    "added": "2026-11-20",
+    "category": "exhibition",
+    "end": "",
+    "fields": [
+      "sound",
+      "music",
+      "newmedia"
+    ],
+    "org": "臺北市立美術館",
+    "place": "台北",
+    "source": "美麗佳人",
+    "start": "2026-10-31",
+    "status": "verify",
+    "summary": "坂本龍一 2000 年代後跨足聲音、影像與裝置的大型回顧，七組大型裝置與 1999 年歌劇《LIFE》檔案，含與高谷史郎、真鍋大度、Carsten Nicolai 的合作。閉展日待確認。",
+    "tags": [
+      "聲音藝術",
+      "裝置"
+    ],
+    "title": "坂本龍一｜觀音．聽時",
+    "url": "https://www.marieclaire.com.tw/lifestyle/art/96853"
+  },
+  {
+    "id": "ex-manabe-tcam-2026",
+    "added": "2026-11-20",
+    "category": "exhibition",
+    "end": "2027-01-03",
+    "fields": [
+      "newmedia",
+      "ai",
+      "sound"
+    ],
+    "org": "臺中市立美術館",
+    "place": "台中",
+    "source": "遠見城市",
+    "start": "2026-10-03",
+    "status": "open",
+    "summary": "真鍋大度海外首次大型個展，三件新作：人工生命、15 個 AI 代理人、果蠅神經連結資料生成聲光。全票 100 元。",
+    "tags": [
+      "AI",
+      "聲光",
+      "即時運算"
+    ],
+    "title": "真鍋大度個展「關係時態—超越模擬的生命形式」",
+    "url": "https://city.gvm.com.tw/article/133474"
+  },
+  {
+    "id": "ex-botto-huashan-2026",
+    "added": "2026-11-20",
+    "category": "exhibition",
+    "end": "2027-01-25",
+    "fields": [
+      "ai",
+      "newmedia"
+    ],
+    "org": "華山1914文創園區",
+    "place": "台北・華山主入口戶外 LED",
+    "source": "關鍵評論網",
+    "start": "2026-11-02",
+    "status": "open",
+    "summary": "去中心化 AI 藝術家 Botto 戶外 LED 展出，策展人 Eleonora Brizi。",
+    "tags": [
+      "AI藝術",
+      "公共螢幕"
+    ],
+    "title": "Botto《藝術家正在輸入》",
+    "url": "https://www.thenewslens.com/article/270898"
+  },
+  {
+    "id": "ex-tainan-biennial-2026",
+    "added": "2026-11-20",
+    "category": "exhibition",
+    "end": "2027-03-01",
+    "fields": [
+      "art"
+    ],
+    "org": "臺南市美術館等",
+    "place": "台南・32 處核心及衛星展區",
+    "source": "Bella儂儂",
+    "start": "2026-10-31",
+    "status": "open",
+    "summary": "以城市地圖串聯 32 處展區的首屆雙年展。",
+    "tags": [
+      "雙年展"
+    ],
+    "title": "首屆台南藝術雙年展",
+    "url": "https://www.bella.tw/articles/movies&culture/60919/2026-november-exhibitions-taiwan-art-guide"
+  },
+  {
+    "id": "ex-aamurakami-chinmei",
+    "added": "2026-11-20",
+    "category": "exhibition",
+    "end": "",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "勤美術館",
+    "place": "台中",
+    "source": "Bella儂儂",
+    "start": "",
+    "status": "verify",
+    "summary": "東京藝術團隊 A.A. Murakami 首度來台，泡泡樹沉浸式裝置。展期待確認。",
+    "tags": [
+      "沉浸式",
+      "裝置"
+    ],
+    "title": "A.A. Murakami《After the Rain》",
+    "url": "https://www.bella.tw/articles/movies&culture/60919/2026-november-exhibitions-taiwan-art-guide"
+  },
+  {
+    "id": "oc-currents-2027",
+    "added": "2026-11-20",
+    "category": "opencall",
+    "deadline": "2026-12-08",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "CURRENTS New Media",
+    "place": "美國 Santa Fe",
+    "source": "California Arts Council",
+    "status": "open",
+    "summary": "年度藝術科技節，展期 2027/6/11–6/20。報名費單件 30 美元、多件每件 25 美元。",
+    "tags": [
+      "國際",
+      "新媒體"
+    ],
+    "title": "CURRENTS 2027 Art & Technology Festival 徵件",
+    "url": "https://arts.ca.gov/?p=69910"
+  },
+  {
+    "id": "oc-emaf-2027",
+    "added": "2026-11-20",
+    "category": "opencall",
+    "deadline": "2026-12-15",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "EMAF",
+    "place": "德國 Osnabrück",
+    "source": "ArtRabbit",
+    "status": "open",
+    "summary": "徵影片、裝置、Expanded 單元。免費報名，收滿 2,200 件即提前截止。",
+    "tags": [
+      "國際",
+      "影像",
+      "裝置",
+      "免費"
+    ],
+    "title": "European Media Art Festival 2027 國際徵件",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/european-media-art-festival-emaf-2027-international-open-call"
+  },
+  {
+    "id": "oc-are-2027",
+    "added": "2026-11-20",
+    "category": "opencall",
+    "deadline": "2026-12-13",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "Universidade Lusófona／WIRE by FilmEU",
+    "place": "葡萄牙 里斯本",
+    "source": "Lusófona",
+    "status": "open",
+    "summary": "開放聯盟外申請者，部分展位保留給 WIRE 內部研究計畫。2027 年 1 月通知結果。",
+    "tags": [
+      "國際",
+      "展覽"
+    ],
+    "title": "ARE 2027 Open Call",
+    "url": "https://www.ulusofona.pt/en/news/are-2027-open-call"
+  },
+  {
+    "id": "oc-haodixia-2026",
+    "added": "2026-11-20",
+    "category": "opencall",
+    "deadline": "2026-12-16",
+    "fields": [
+      "art"
+    ],
+    "org": "好地下藝術空間",
+    "place": "台灣",
+    "source": "非池中藝術網",
+    "status": "verify",
+    "summary": "非池中藝術網徵件列表收錄，細節請見原公告。",
+    "tags": [
+      "台灣",
+      "展覽"
+    ],
+    "title": "好地下藝術空間 2026 OPEN CALL",
+    "url": "https://artemperor.tw/resources/982"
+  },
+  {
+    "id": "oc-moc-techart-grant",
+    "added": "2026-11-20",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "sound",
+      "ai"
+    ],
+    "org": "文化部",
+    "place": "台灣",
+    "source": "文化部作業要點",
+    "status": "verify",
+    "summary": "常態競爭型補助，每案上限新台幣 500 萬元，可提一年或兩年計畫；重視國際展演合作。互動、感測、沉浸投影、聲音、AI 皆屬範圍。下一期收件日待確認。",
+    "tags": [
+      "補助",
+      "台灣"
+    ],
+    "title": "文化部 科技藝術創作發展補助",
+    "url": "https://cdd.stust.edu.tw/Sysid/cdd/files/attachfile/guid/s_32021_1f07fcc1-9c0f-435b-bba6-f5feb2dac7d0/1141107%20科技藝術創作發展補助計畫要點.pdf"
+  },
+  {
+    "id": "rs-archa-prague",
+    "added": "2026-11-20",
+    "category": "residency",
+    "deadline": "2026-12-16",
+    "fields": [
+      "art"
+    ],
+    "org": "Archa",
+    "place": "捷克 布拉格",
+    "source": "藝術進駐網",
+    "status": "open",
+    "summary": "支援藝術實驗與研究，對象涵蓋不同職涯階段。",
+    "tags": [
+      "國際",
+      "短期"
+    ],
+    "title": "阿庫斯駐地：2027 夏季及 2028 冬季短期駐村",
+    "url": "https://artres.moc.gov.tw/zh/front/index"
+  },
+  {
+    "id": "rs-spacemoor-keelung",
+    "added": "2026-11-20",
+    "category": "residency",
+    "deadline": "2026-12-31",
+    "fields": [
+      "art"
+    ],
+    "org": "星濱山",
+    "place": "基隆",
+    "source": "藝術進駐網",
+    "status": "open",
+    "summary": "鼓勵連結基隆海港，不限領域與媒材。",
+    "tags": [
+      "台灣",
+      "在地"
+    ],
+    "title": "永晝海濱美術館 Space Moor：展覽銷售／駐港創作 Open Call",
+    "url": "https://artres.moc.gov.tw/zh/calls/content/ff80818198faf3a2019908590e4f0008"
+  },
+  {
+    "id": "rs-corazon-argentina",
+    "added": "2026-11-20",
+    "category": "residency",
+    "deadline": "2026-12-31",
+    "fields": [
+      "sound",
+      "art"
+    ],
+    "org": "Residencia Corazón",
+    "place": "阿根廷 拉普拉塔",
+    "source": "藝術進駐網",
+    "status": "open",
+    "summary": "成立逾 20 年，收藝術家、作家、攝影師、策展人，強調聲音與創作旅程。",
+    "tags": [
+      "國際",
+      "聲音"
+    ],
+    "title": "柯拉松．心藝村 Residencia Corazón",
+    "url": "https://artres.moc.gov.tw/zh/calls/list"
+  },
+  {
+    "id": "rs-farm-studio-india",
+    "added": "2026-11-20",
+    "category": "residency",
+    "deadline": "2026-12-01",
+    "fields": [
+      "art"
+    ],
+    "org": "Farm Studio／Hinge Arts Space",
+    "place": "印度 西羅希",
+    "source": "藝術進駐網",
+    "status": "open",
+    "summary": "拉賈斯坦鄉村，提供室內工作室、沙漠農場戶外場地與 Andore 村空間。",
+    "tags": [
+      "國際"
+    ],
+    "title": "2027 農場工作室國際藝術駐村",
+    "url": "https://artres.moc.gov.tw/zh/front/index"
+  },
+  {
+    "id": "rs-futures-of-listening",
+    "added": "2026-11-20",
+    "category": "residency",
+    "end": "2027-03",
+    "fields": [
+      "sound",
+      "music",
+      "game"
+    ],
+    "org": "Futures of Listening × 4DSOUND",
+    "place": "荷蘭 阿姆斯特丹",
+    "source": "Fiber",
+    "start": "2027-01",
+    "status": "verify",
+    "summary": "研究非線性聲音敘事的互動聆聽體驗，歡迎媒體／聲音藝術家、作曲、田野錄音、遊戲聲音設計。截止日待確認。",
+    "tags": [
+      "聲音",
+      "空間音響"
+    ],
+    "title": "Worlding Narratives: Roaming Sound Space",
+    "url": "https://fiber.homerun.co/artist-residency-worlding-narratives"
+  },
+  {
+    "id": "rs-soulangh-2027-result",
+    "added": "2026-11-20",
+    "category": "residency",
+    "fields": [
+      "art"
+    ],
+    "org": "蕭壠文化園區",
+    "place": "台南 佳里",
+    "source": "非池中藝術網",
+    "status": "open",
+    "summary": "結果公佈日為 2026-11-20。進駐期 2027/3/1–10/30（暫定）。有申請者請查官網與信箱。",
+    "tags": [
+      "台灣",
+      "結果公告"
+    ],
+    "title": "2027 蕭壠國際藝術村 駐村甄選結果公告",
+    "url": "https://artemperor.tw/resources/982"
+  },
+  {
+    "id": "job-104-unreal-ta",
+    "added": "2026-11-20",
+    "category": "job",
+    "fields": [
+      "game",
+      "ai"
+    ],
+    "org": "104 人力銀行刊登",
+    "place": "台灣",
+    "source": "104",
+    "status": "verify",
+    "summary": "AI 虛擬人方向的 Unreal 技術美術職缺。刊登日與是否仍開放待確認。",
+    "tags": [
+      "Unreal",
+      "技術美術",
+      "虛擬人"
+    ],
+    "title": "【AI虛擬人】(資深) Unreal Technical Artist",
+    "url": "https://www.104.com.tw/job/7nrz7"
+  },
+  {
+    "id": "job-corma-planner",
+    "added": "2026-11-20",
+    "category": "job",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "Corma 科碼新媒體",
+    "place": "台灣",
+    "source": "Yourator",
+    "status": "verify",
+    "summary": "企劃資料蒐集、授權聯繫、提案簡報、社群執行。最後更新 2026-07-01，可能已關閉。",
+    "tags": [
+      "企劃",
+      "互動科技"
+    ],
+    "title": "互動科技企劃助理",
+    "url": "https://www.yourator.co/companies/Corma/jobs/47318"
+  },
+  {
+    "id": "job-amnh-sr-ct",
+    "added": "2026-11-20",
+    "category": "job",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "American Museum of Natural History",
+    "place": "美國 紐約",
+    "source": "AcademicJobs",
+    "status": "verify",
+    "summary": "參與媒體裝置從提案到建置，整合互動技術進展覽。截止日待確認。",
+    "tags": [
+      "博物館",
+      "Creative Technologist"
+    ],
+    "title": "Senior Creative Technologist",
+    "url": "https://www.academicjobs.com/university-jobs/senior-creative-technologist-new-york-new-york/462092"
+  },
+  {
+    "id": "job-csc-museum-tech",
+    "added": "2026-11-20",
+    "category": "job",
+    "fields": [
+      "newmedia",
+      "game"
+    ],
+    "org": "California Science Center",
+    "place": "美國 洛杉磯",
+    "source": "AIC Career Center",
+    "status": "verify",
+    "summary": "工具：Unity、TouchDesigner、Unreal、Arduino、BrightSign、Raspberry Pi、Python。背景：互動媒體、沉浸式體驗。截止日待確認。",
+    "tags": [
+      "TouchDesigner",
+      "Unity",
+      "博物館"
+    ],
+    "title": "Museum Technology Specialist",
+    "url": "https://careers.culturalheritage.org/job/museum-technology-specialist/79170257"
+  },
+  {
+    "id": "in-arttaipei-2026-wrap",
+    "added": "2026-11-20",
+    "category": "industry",
+    "fields": [
+      "art"
+    ],
+    "org": "中華民國畫廊協會",
+    "place": "台北世貿一館",
+    "source": "中央社訊息平台 2026-11-03",
+    "status": "open",
+    "summary": "購藏觀眾中觀展資歷一年以下者，從 2023 年 10.9% 升至 2026 年 20.8%；資歷 5 年以上者連續 4 年占購藏人群逾五成。",
+    "tags": [
+      "藝術市場",
+      "藝博會"
+    ],
+    "title": "ART TAIPEI 2026 落幕：新世代藏家崛起",
+    "url": "https://www.cna.com.tw/postwrite/chi/448807"
+  },
+  {
+    "id": "in-taga-art-tech-2026",
+    "added": "2026-11-20",
+    "category": "industry",
+    "fields": [
+      "art",
+      "ai"
+    ],
+    "org": "中華民國畫廊協會",
+    "place": "台灣",
+    "source": "台灣英文新聞",
+    "status": "open",
+    "summary": "「One Anchor One Lab」策略：官網與線上展廳導入 AI 檢索、與工研院合作；ART TAIPEI 首度攜手 COMPUTEX 展數位藝術；台中藝博移師台中國際會展中心。",
+    "tags": [
+      "藝術市場",
+      "AI"
+    ],
+    "title": "畫廊協會定調 2026 為「藝術與科技共生」年",
+    "url": "https://www.taiwannews.com.tw/zh/news/6294867"
+  },
+  {
+    "id": "in-clab-transdim-forum",
+    "added": "2026-11-20",
+    "category": "industry",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "C-LAB × 工研院",
+    "place": "台北 空總",
+    "source": "中央社訊息平台",
+    "status": "open",
+    "summary": "10/16 舉辦。巴黎美院數位基地、UQAM、RMIT 越南講者談 Live Coding 教學、XR 敘事與數位文化永續。",
+    "tags": [
+      "人才培育",
+      "XR",
+      "論壇"
+    ],
+    "title": "2026 跨維科技藝術論壇：科藝人才培育與國際機構趨勢",
+    "url": "https://www.cna.com.tw/postwrite/chi/446809"
+  },
+  {
+    "id": "in-clab-new-theatre",
+    "added": "2026-11-20",
+    "category": "industry",
+    "fields": [
+      "newmedia"
+    ],
+    "org": "C-LAB",
+    "place": "台北 空總北草坪",
+    "source": "C-LAB 徵件簡章",
+    "status": "open",
+    "summary": "徵選團隊規劃設計及製作，總預算新台幣 5,000 萬元（含稅），以 2026-12-31 前啟用為原則。",
+    "tags": [
+      "場館",
+      "基礎建設"
+    ],
+    "title": "C-LAB 新劇場標案：5,000 萬元、以 2026 年底前啟用為原則",
+    "url": "https://open-call.clab.org.tw/template/aset-2026/assets/files/徵件簡章.pdf"
+  },
+  {
+    "id": "in-creative-tech-roles",
+    "added": "2026-11-20",
+    "category": "industry",
+    "fields": [
+      "newmedia",
+      "ai"
+    ],
+    "org": "Creativepool",
+    "place": "國際",
+    "source": "Creativepool",
+    "status": "open",
+    "summary": "產業評論：工具迭代太快，能把技術轉成商業與文化上可用成果的人更有價值。",
+    "tags": [
+      "職涯",
+      "趨勢"
+    ],
+    "title": "Creative Technologist 成為 2026 高薪新興創意職位",
+    "url": "https://creativepool.com/someone/news/the-best-paid-emerging-creative-roles-in-2026-from-creative-technologist-to-ai-product-manager.34689"
+  },
+  {
+    "id": "ex-ctm-festival-2027",
+    "added": "2026-11-23",
+    "category": "exhibition",
+    "end": "2027-01-31",
+    "fields": [
+      "electronic",
+      "experimental",
+      "sound"
+    ],
+    "org": "CTM Festival",
+    "place": "德國柏林",
+    "source": "CTM Festival",
+    "start": "2027-01-22",
+    "status": "open",
+    "summary": "柏林冒險音樂與藝術節，含實驗／電子音樂演出、空間音訊與傳統再合成實驗室。",
+    "tags": [
+      "音樂節",
+      "電子音樂",
+      "空間音訊"
+    ],
+    "title": "CTM Festival 2027",
+    "url": "https://www.ctm-festival.de/festival-2027/open-calls"
+  },
+  {
+    "id": "ex-indie-live-expo-2026-12",
+    "added": "2026-11-23",
+    "category": "exhibition",
+    "end": "2026-12-01",
+    "fields": [
+      "game"
+    ],
+    "org": "INDIE Live Expo",
+    "place": "日本／線上",
+    "source": "Gematsu",
+    "start": "2026-12-01",
+    "status": "open",
+    "summary": "日本大型獨立遊戲線上發表會，12/1 播出，可觀摩亞洲獨立遊戲動態。",
+    "tags": [
+      "獨立遊戲",
+      "線上",
+      "日本"
+    ],
+    "title": "INDIE Live Expo 2026 冬季線上發表會",
+    "url": "https://www.gematsu.com/2026/09/indie-live-expo-december-1-2026-developer-submissions-open"
+  },
+  {
+    "id": "ex-taipei-game-show-2027",
+    "added": "2026-11-23",
+    "category": "exhibition",
+    "fields": [
+      "game"
+    ],
+    "org": "台北市電腦公會",
+    "place": "台北南港展覽館",
+    "source": "Inven Global",
+    "status": "verify",
+    "summary": "確定 2027 年 1 月舉行，含 Indie Game Award 與 B2B 媒合，確切日期請見官網。",
+    "tags": [
+      "電玩展",
+      "台北",
+      "獨立遊戲"
+    ],
+    "title": "台北國際電玩展 2027",
+    "url": "https://www.invenglobal.com/articles/23340/taipei-game-show-2027-confirmed-for-next-january-global-exhibitor-recruitment-begins"
+  },
+  {
+    "id": "in-fl-studio-agentic-ai",
+    "added": "2026-11-23",
+    "category": "industry",
+    "fields": [
+      "music",
+      "ai",
+      "electronic"
+    ],
+    "org": "MusicRadar",
+    "place": "全球",
+    "source": "MusicRadar",
+    "status": "verify",
+    "summary": "FL Studio 可透過 agent 式聊天介面直接在 DAW 內執行操作，代表 agent 正進入主流音樂製作工作流程。",
+    "tags": [
+      "DAW",
+      "AI agent",
+      "音樂製作"
+    ],
+    "title": "FL Studio 內建 agentic AI 聊天助理可直接操作 DAW",
+    "url": "https://www.musicradar.com/music-tech/you-can-now-control-fl-studio-with-an-ai-chatbot-from-inside-the-daw"
+  },
+  {
+    "id": "in-iga-2027-finalists",
+    "added": "2026-11-23",
+    "category": "industry",
+    "fields": [
+      "game"
+    ],
+    "org": "台北國際電玩展",
+    "place": "台灣",
+    "source": "gamebiz",
+    "status": "verify",
+    "summary": "台北電玩展 Indie Game Award 2027 公布入圍，報名來自 53 個國家地區共 731 隊，創作者可觀察入圍風格。",
+    "tags": [
+      "獨立遊戲",
+      "獎項",
+      "台北電玩展"
+    ],
+    "title": "Indie Game Award 2027 入圍公布：53 國 731 隊報名",
+    "url": "https://gamebiz.jp/news/434014"
+  },
+  {
+    "id": "in-suno-v6-labels",
+    "added": "2026-11-23",
+    "category": "industry",
+    "fields": [
+      "music",
+      "ai"
+    ],
+    "org": "Tech Insider",
+    "place": "全球",
+    "source": "Tech Insider",
+    "status": "verify",
+    "summary": "AI 音樂平台 Suno 推出 v6，並與多家唱片與發行商達成合作，授權化成為 AI 音樂新常態。",
+    "tags": [
+      "AI音樂",
+      "版權",
+      "授權"
+    ],
+    "title": "Suno v6 推出並與華納、BMG、Believe 合作",
+    "url": "https://tech-insider.org/suno-v6-launch-warner-bmg-believe-2026/"
+  },
+  {
+    "id": "job-appier-ai-creative-designer",
+    "added": "2026-11-23",
+    "category": "job",
+    "fields": [
+      "ai",
+      "web"
+    ],
+    "org": "Appier",
+    "place": "台北（請確認）",
+    "source": "Greenhouse",
+    "status": "verify",
+    "summary": "台灣 AI 公司 Appier 徵 AI 創意設計師，結合生成式工具進行視覺與行銷創作。",
+    "tags": [
+      "AI設計",
+      "台灣",
+      "職缺"
+    ],
+    "title": "AI Creative Designer",
+    "url": "https://job-boards.greenhouse.io/appier/jobs/7364435"
+  },
+  {
+    "id": "job-wpp-creative-technologist-sg",
+    "added": "2026-11-23",
+    "category": "job",
+    "fields": [
+      "web",
+      "newmedia",
+      "ai"
+    ],
+    "org": "WPP Production",
+    "place": "新加坡",
+    "source": "WPP Production",
+    "status": "verify",
+    "summary": "廣告製作集團徵創意技術人，負責互動、AI 與新興科技原型開發。",
+    "tags": [
+      "創意技術",
+      "互動",
+      "新加坡"
+    ],
+    "title": "Creative Technologist（新加坡）",
+    "url": "https://www.wppproduction.com/careers/job/creative-technologist-6114406004"
+  },
+  {
+    "id": "oc-beast-feast-2027",
+    "added": "2026-11-23",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "experimental",
+      "electronic"
+    ],
+    "org": "BEAST, University of Birmingham",
+    "place": "英國伯明罕",
+    "source": "University of Birmingham",
+    "status": "verify",
+    "summary": "多聲道擴聲系統 BEAST 的年度電聲音樂節，徵求以「Wild」為題的聲學音樂、講座與裝置。",
+    "tags": [
+      "電聲音樂",
+      "多聲道",
+      "徵件"
+    ],
+    "title": "BEAST FEaST 2027「Wild」作品／講座／裝置徵件",
+    "url": "https://www.birmingham.ac.uk/news/2026/beast-feast-2027-wild-call-for-works-talks-and-installations"
+  },
+  {
+    "id": "oc-ctm-research-networking-2027",
+    "added": "2026-11-23",
+    "category": "opencall",
+    "deadline": "2026-11-30",
+    "fields": [
+      "sound",
+      "experimental",
+      "music"
+    ],
+    "org": "CTM Festival",
+    "place": "德國柏林",
+    "source": "CTM Festival",
+    "status": "open",
+    "summary": "CTM 2027 研究交流日徵求音樂、聲音與數位文化相關研究發表，適合有論述或實踐研究的聲音創作者。",
+    "tags": [
+      "研究",
+      "發表",
+      "柏林"
+    ],
+    "title": "CTM 2027 Research Networking Day 發表徵件",
+    "url": "https://www.ctm-festival.de/festival-2027/open-calls/research-networking-day-2027"
+  },
+  {
+    "id": "oc-gamescom-latam-2027-indie",
+    "added": "2026-11-23",
+    "category": "opencall",
+    "fields": [
+      "game"
+    ],
+    "org": "gamescom latam",
+    "place": "巴西聖保羅",
+    "source": "GamesBeat",
+    "status": "verify",
+    "summary": "拉美最大遊戲展開放免費獨立遊戲報名與講者徵求，可爭取展位與曝光。",
+    "tags": [
+      "獨立遊戲",
+      "展會",
+      "拉美"
+    ],
+    "title": "gamescom latam 2027 免費獨立遊戲徵件與講者徵求",
+    "url": "https://gamesbeat.com/gamescom-latam-opens-speaker-call-and-free-indie-game-submissions-for-2027/"
+  },
+  {
+    "id": "rs-archaive-2027",
+    "added": "2026-11-23",
+    "category": "residency",
+    "fields": [
+      "ai",
+      "newmedia"
+    ],
+    "org": "ARCHAIVE",
+    "place": "德、義、荷、葡、西／遠端",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "探討 AI 與檔案、文化記憶的多國駐村，可遠端參與，對非歐洲藝術家較友善。",
+    "tags": [
+      "AI",
+      "檔案",
+      "遠端"
+    ],
+    "title": "ARCHAIVE：AI 與文化記憶駐村 2027",
+    "url": "https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote"
+  },
+  {
+    "id": "rs-cusp-iceland-2027",
+    "added": "2026-11-23",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "sound",
+      "art"
+    ],
+    "org": "冰島國家美術館",
+    "place": "冰島",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "針對錄像、聲音等時基媒材創作者的駐村計畫。",
+    "tags": [
+      "時基媒體",
+      "冰島",
+      "駐村"
+    ],
+    "title": "CUSP 時基媒體藝術家駐村 2027",
+    "url": "https://on-the-move.org/news/national-gallery-icelandcusp-residency-time-based-media-artists-2027-iceland"
+  },
+  {
+    "id": "rs-emap-2027",
+    "added": "2026-11-23",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "art",
+      "ai"
+    ],
+    "org": "EMAP",
+    "place": "歐洲多城",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "歐洲媒體藝術平台年度駐村，於多個媒體藝術機構進行，成果於聯盟展演。",
+    "tags": [
+      "媒體藝術",
+      "駐村",
+      "歐洲"
+    ],
+    "title": "European Media Art Platform 駐村 2027",
+    "url": "https://on-the-move.org/news/european-media-art-platform-residency-programme-2027"
+  },
+  {
+    "id": "rs-eon-mensch-maschine-2027",
+    "added": "2026-11-23",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "ai",
+      "art"
+    ],
+    "org": "E.ON Stiftung",
+    "place": "德國／波蘭",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "以人與機器關係為題的科技藝術駐村，On the Move 於 11/20 刊出，截止日請至原頁確認。",
+    "tags": [
+      "駐村",
+      "人機",
+      "歐洲"
+    ],
+    "title": "Mensch Maschine VISIT 駐村計畫 2027",
+    "url": "https://on-the-move.org/news/eon-stiftung-mensch-maschine-visit-residency-programme-2027-germany-poland"
+  },
+  {
+    "id": "in-magda-open-source-ai-daw",
+    "added": "2026-11-27",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "org": "MAGDA",
+    "place": "國際（開源）",
+    "source": "KVR Audio",
+    "status": "verify",
+    "summary": "內建 AI 的開源 DAW 釋出 v0.9.0，可以拿來研究或改造 agent 操作 DAW 的流程。",
+    "tags": [
+      "開源",
+      "DAW",
+      "AI"
+    ],
+    "title": "MAGDA：整合 AI 的開源免費 DAW（v0.9.0）",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?p=9233572"
+  },
+  {
+    "id": "in-splice-ai-daw",
+    "added": "2026-11-27",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music",
+      "electronic"
+    ],
+    "org": "Splice",
+    "place": "國際",
+    "source": "MusicRadar",
+    "status": "verify",
+    "summary": "取樣平台 Splice 推出自家 AI DAW，MusicRadar 評為「像作弊碼」，但對創作歸屬提出疑問。",
+    "tags": [
+      "Splice",
+      "AI DAW",
+      "取樣"
+    ],
+    "title": "Splice 推出 AI DAW",
+    "url": "https://www.musicradar.com/music-tech/splices-new-ai-daw-feels-like-a-cheat-code-for-music-production-but-it-left-us-with-one-big-question"
+  },
+  {
+    "id": "in-suno-studio-2",
+    "added": "2026-11-27",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "org": "Suno",
+    "place": "國際",
+    "source": "MusicRadar",
+    "status": "verify",
+    "summary": "Suno 的線上 DAW 加入對話式 agent，可以直接改編曲、處理聲音，甚至生成自訂外掛。AI 從生成整首歌往 DAW 工作流程移動。",
+    "tags": [
+      "Suno",
+      "AI DAW",
+      "agent"
+    ],
+    "title": "Suno Studio 2.0 加入能操作專案、轉換聲音、生成外掛的 AI 助理",
+    "url": "https://www.musicradar.com/music-tech/sunos-studio-2-0-adds-an-ai-chatbot-that-can-control-your-project-transform-sounds-and-generate-custom-plugins"
+  },
+  {
+    "id": "job-nahimic-audio-engineer-taipei",
+    "added": "2026-11-27",
+    "category": "job",
+    "fields": [
+      "sound",
+      "game"
+    ],
+    "org": "Nahimic",
+    "place": "台北",
+    "source": "Hitmarker",
+    "status": "verify",
+    "summary": "做遊戲與 PC 音效軟體的 Nahimic 台北團隊在招音訊工程師，適合懂 DSP 的聲音創作者。",
+    "tags": [
+      "音訊工程",
+      "DSP",
+      "台北"
+    ],
+    "title": "Nahimic Audio Engineer（台北）",
+    "url": "https://hitmarker.net/jobs/nahimic-audio-engineer-472620"
+  },
+  {
+    "id": "oc-aizart-ai-music",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "org": "Aizart 愛札特",
+    "place": "台灣",
+    "source": "聯合報",
+    "status": "verify",
+    "summary": "徵求人機共創的 AI 音樂展演作品，聯合報有報導。期程與截止日請查原文或主辦單位。",
+    "tags": [
+      "AI音樂",
+      "人機共創",
+      "台灣"
+    ],
+    "title": "「Aizart｜愛札特」AI 音樂新聲帶展演徵件",
+    "url": "https://udn.com/news/story/7266/9473541"
+  },
+  {
+    "id": "oc-artrabbit-air-2027-ny",
+    "added": "2026-11-27",
+    "category": "residency",
+    "fields": [
+      "art"
+    ],
+    "org": "（見 ArtRabbit 刊登）",
+    "place": "美國紐約",
+    "source": "ArtRabbit",
+    "status": "verify",
+    "summary": "ArtRabbit 列在 2026 年 12 月截止的紐約 2027 年駐村徵件（付費推廣刊登）。主辦單位與條件請先查證。",
+    "tags": [
+      "紐約",
+      "駐村",
+      "需查證"
+    ],
+    "title": "2027 紐約藝術家駐村徵件",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/open-call-for-artists-in-residence-2027-new-york"
+  },
+  {
+    "id": "oc-async-museum-web-art",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "web",
+      "newmedia"
+    ],
+    "org": "Async Museum",
+    "place": "線上",
+    "source": "RACC",
+    "status": "verify",
+    "summary": "徵求以瀏覽器為媒材的網路藝術，很適合 creative coding、WebGL 作品。截止日請確認。",
+    "tags": [
+      "網路藝術",
+      "瀏覽器",
+      "線上展"
+    ],
+    "title": "Async Museum 網路藝術作品徵件",
+    "url": "https://racc.org/resources/listings/open-call-async-museum-submissions-for-web-based-art/"
+  },
+  {
+    "id": "oc-cica-11th-newmedia",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "CICA Museum",
+    "place": "韓國",
+    "source": "ArtRabbit",
+    "status": "verify",
+    "summary": "同時徵求新媒體藝術論文與展出作品，ArtRabbit 列在 2026 年 11 月。實際截止日請確認，可能很快就截止。",
+    "tags": [
+      "韓國",
+      "新媒體",
+      "研討會"
+    ],
+    "title": "第 11 屆 CICA 新媒體藝術研討會與展覽徵件",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/november/call-for-submissions-the-11th-cica-new-media-art-conference-exhibitions"
+  },
+  {
+    "id": "oc-magfest-indie-retro-showcase",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "game"
+    ],
+    "org": "MAGFest",
+    "place": "美國",
+    "source": "Game Developer",
+    "status": "verify",
+    "summary": "MAGFest 為復古主機自製遊戲開的展示徵件，Game Developer 有刊出新聞稿。截止日請確認。",
+    "tags": [
+      "獨立遊戲",
+      "復古",
+      "展會"
+    ],
+    "title": "MAGFest Indie Retro Homebrew Showcase 徵件",
+    "url": "https://www.gamedeveloper.com/press-release/calling-all-devs-magfest-indie-retro-homebrew-showcase-submissions-are-now-open"
+  },
+  {
+    "id": "oc-nola-jazz-fellowship-2027",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "music"
+    ],
+    "org": "New Orleans Jazz & Heritage Archive",
+    "place": "美國紐奧良",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "支持以紐奧良音樂檔案為基礎的研究，2026/11/25 在 On the Move 刊出。截止日請到官網確認。",
+    "tags": [
+      "爵士",
+      "檔案研究",
+      "補助"
+    ],
+    "title": "New Orleans Jazz & Heritage Archive 2027 研究補助",
+    "url": "https://on-the-move.org/news/new-orleans-jazz-heritage-archive-fellowship-research-grant-2027-usa"
+  },
+  {
+    "id": "oc-organised-sound-32-3",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "experimental",
+      "electronic",
+      "sound"
+    ],
+    "org": "Organised Sound（Cambridge）",
+    "place": "線上／國際",
+    "source": "CEC conference list",
+    "status": "verify",
+    "summary": "電子原音音樂期刊的專題徵稿，談作曲裡的工藝與技術。適合想寫創作研究的人，截止日請看原始公告。",
+    "tags": [
+      "電子原音",
+      "期刊",
+      "論文"
+    ],
+    "title": "Organised Sound 32/3「電子原音音樂中的藝術與工藝」徵稿",
+    "url": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs"
+  },
+  {
+    "id": "oc-sado-galaxy-2027",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "art"
+    ],
+    "org": "Sado Island Galaxy Art Festival",
+    "place": "日本新潟佐渡",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "佐渡島 2027 年藝術祭的藝術家徵集，On the Move 有刊登。期程與截止日請確認。",
+    "tags": [
+      "日本",
+      "離島",
+      "藝術祭"
+    ],
+    "title": "佐渡島 Galaxy Art Festival 2027",
+    "url": "https://on-the-move.org/news/sado-island-galaxy-art-festival-2027-japan"
+  },
+  {
+    "id": "oc-siaf-2027-opencall",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "org": "Sapporo International Art Festival",
+    "place": "日本札幌",
+    "source": "SIAF",
+    "status": "verify",
+    "summary": "SIAF 2027 的公開徵件頁。SIAF 一向以媒體藝術為重點，徵件類別與截止日請到官網確認。",
+    "tags": [
+      "日本",
+      "藝術祭",
+      "媒體藝術"
+    ],
+    "title": "札幌國際藝術祭 SIAF 2027 公開徵件",
+    "url": "https://siaf.jp/en/2027/opencall/"
+  },
+  {
+    "id": "oc-sonar-knowcase-2027",
+    "added": "2026-11-27",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "sound",
+      "ai"
+    ],
+    "org": "Sónar+D / Fundación Cotec",
+    "place": "西班牙",
+    "source": "Sónar",
+    "status": "verify",
+    "summary": "徵求在 KNOWCASE 展出的數位文化裝置作品。辦法與截止日請看 Sónar 官網的 terms。",
+    "tags": [
+      "裝置",
+      "數位文化",
+      "Sónar"
+    ],
+    "title": "Sónar+D × Fundación Cotec KNOWCASE 2027 數位文化裝置徵件",
+    "url": "https://sonar.es/en/knowcase-open-call-2027"
+  },
+  {
+    "id": "rs-fusion-residency-ii",
+    "added": "2026-11-27",
+    "category": "residency",
+    "fields": [
+      "music",
+      "art"
+    ],
+    "org": "Expertise France",
+    "place": "迦納（含多哥、象牙海岸）",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "在西非進行跨國共創的駐村，被 On the Move 列在音樂／聲音類，2026/11/23 刊出。資格與截止日請查官網。",
+    "tags": [
+      "西非",
+      "駐村",
+      "跨國共創"
+    ],
+    "title": "Expertise France Fusion Residency II",
+    "url": "https://on-the-move.org/news/expertise-france-fusion-residency-ii-artists-ghana-togo-and-cote-divoire-ghana"
+  },
+  {
+    "id": "rs-icst-zurich-air",
+    "added": "2026-11-27",
+    "category": "residency",
+    "fields": [
+      "sound",
+      "electronic",
+      "experimental"
+    ],
+    "org": "ZHdK ICST",
+    "place": "瑞士蘇黎世",
+    "source": "ZHdK / mica",
+    "status": "verify",
+    "summary": "蘇黎世藝術大學電腦音樂與聲音科技研究所的駐村徵件，適合做空間聲音與電子音樂研究的人。期程與截止日請到官網確認。",
+    "tags": [
+      "電腦音樂",
+      "駐村",
+      "瑞士"
+    ],
+    "title": "ICST 電腦音樂與聲音科技研究所駐村徵件",
+    "url": "https://www.zhdk.ch/20706"
+  },
+  {
+    "id": "rs-ligeti-center-2027",
+    "added": "2026-11-27",
+    "category": "residency",
+    "deadline": "2027-01-10",
+    "end": "2027-06-30",
+    "fields": [
+      "sound",
+      "experimental",
+      "art"
+    ],
+    "org": "ligeti center",
+    "place": "德國漢堡",
+    "source": "On the Move",
+    "status": "open",
+    "summary": "2027 年 4 月至 6 月底在漢堡駐村，題目包括醫院聲景、無線多聲道喇叭、聲音雕塑和即時 3D 音訊效果。提供每月 1,200 歐元、住宿與 Production Lab。",
+    "tags": [
+      "聲音藝術",
+      "空間音訊",
+      "藝術科學",
+      "德國"
+    ],
+    "title": "Ligeti Center 2027 藝術家與科學家駐村「Where Sound Shapes Space」",
+    "url": "https://on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany"
+  },
+  {
+    "id": "in-playgama-agent-tools",
+    "added": "2026-11-30",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "game",
+      "web"
+    ],
+    "org": "Playgama",
+    "place": "線上",
+    "source": "GamesBeat",
+    "status": "verify",
+    "summary": "網頁遊戲平台 Playgama 發布工具組，讓 AI agent 能分析、調整並更新遊戲。",
+    "tags": [
+      "AI agent",
+      "網頁遊戲",
+      "工具"
+    ],
+    "title": "Playgama 推出讓 AI agent 自行分析與更新遊戲的工具",
+    "url": "https://gamesbeat.com/playgama-launches-a-suite-of-tools-that-lets-ai-agents-analyze-refine-and-update-games-on-their-own/"
+  },
+  {
+    "id": "in-soundverse-fall-2026",
+    "added": "2026-11-30",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "org": "Soundverse",
+    "place": "線上",
+    "source": "Soundverse Blog",
+    "status": "verify",
+    "summary": "AI 音樂平台 Soundverse 整理秋季推出的工具、模型與 App。",
+    "tags": [
+      "AI 音樂",
+      "工具",
+      "模型"
+    ],
+    "title": "Soundverse 2026 秋季新工具與模型",
+    "url": "https://www.soundverse.ai/blog/article/soundverse-fall-2026-launches"
+  },
+  {
+    "id": "job-kojima-sound-designer",
+    "added": "2026-11-30",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "org": "Kojima Productions",
+    "place": "東京，日本",
+    "source": "Kojima Productions",
+    "status": "verify",
+    "summary": "小島工作室招募遊戲聲音設計師（官方職缺頁）。",
+    "tags": [
+      "遊戲音效",
+      "東京",
+      "職缺"
+    ],
+    "title": "Kojima Productions 聲音設計師",
+    "url": "https://www.kojimaproductions.jp/en/sound-designer"
+  },
+  {
+    "id": "oc-beatport-next-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "electronic"
+    ],
+    "org": "Beatport",
+    "place": "線上／國際",
+    "source": "Beatportal",
+    "status": "verify",
+    "summary": "Beatport 扶植新銳電子音樂人的年度計畫已開放申請；截止日請查原文。",
+    "tags": [
+      "電子音樂",
+      "新銳扶植",
+      "DJ／製作人"
+    ],
+    "title": "Beatport Next 2027 新銳藝人計畫",
+    "url": "https://www.beatportal.com/articles/1675794-beatport-next-2027-applications-open-how-to-apply"
+  },
+  {
+    "id": "oc-campground27",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "experimental"
+    ],
+    "org": "CAMP（musiquecontemporaine.org 刊登）",
+    "place": "加拿大",
+    "source": "musiquecontemporaine.org",
+    "status": "verify",
+    "summary": "當代／實驗音樂聚會 CAMPGround27 徵求作品與提案。",
+    "tags": [
+      "實驗音樂",
+      "徵件",
+      "加拿大"
+    ],
+    "title": "CAMPGround27 作品與提案徵集",
+    "url": "https://musiquecontemporaine.org/node/2402"
+  },
+  {
+    "id": "oc-echoes-hybrid-space",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "sound",
+      "newmedia"
+    ],
+    "org": "卑爾根大學 Grieg Academy",
+    "place": "卑爾根，挪威",
+    "source": "UiB",
+    "status": "verify",
+    "summary": "以混合空間（實體＋數位）為題的作曲家公開徵件。",
+    "tags": [
+      "作曲",
+      "混合空間",
+      "挪威"
+    ],
+    "title": "Echoes in Hybrid Space 作曲家徵件",
+    "url": "https://arkiv.kmd.uib.no/en/Calendar/news/echoes-in-hybrid-space"
+  },
+  {
+    "id": "oc-goethe-hk-zeitgeist-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "org": "香港歌德學院",
+    "place": "香港",
+    "source": "Goethe-Institut Hongkong",
+    "status": "verify",
+    "summary": "香港歌德學院 2027 年藝廊展覽公開徵集。",
+    "tags": [
+      "展覽徵件",
+      "香港",
+      "亞洲"
+    ],
+    "title": "2027 歌德藝廊：香港 Zeitgeist 公開徵集",
+    "url": "https://www.goethe.de/ins/hon/cn/kul/opc/z27.html"
+  },
+  {
+    "id": "oc-great-escape-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "music"
+    ],
+    "org": "The Great Escape",
+    "place": "布萊頓，英國",
+    "source": "Great Escape 官網",
+    "status": "verify",
+    "summary": "英國重要新秀展演音樂節開放藝人報名，適合想打歐洲市場的樂團與製作人。",
+    "tags": [
+      "showcase",
+      "音樂節",
+      "英國"
+    ],
+    "title": "The Great Escape 2027 演出申請",
+    "url": "https://greatescapefestival.com/?p=284893"
+  },
+  {
+    "id": "oc-main-festival-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "deadline": "2026-11-30",
+    "fields": [
+      "music",
+      "electronic",
+      "experimental"
+    ],
+    "org": "MA/IN Festival",
+    "place": "義大利",
+    "source": "scorefol.io",
+    "status": "open",
+    "summary": "媒體藝術與電子音樂節徵件，與 CRM、AGON 等研究中心合作，報名費 20 歐元，今天截止。",
+    "tags": [
+      "徵曲",
+      "電子音樂",
+      "今天截止"
+    ],
+    "title": "MA/IN Festival 2027 徵曲（openMAIN）",
+    "url": "https://www.mainfest.it/en/openmain/"
+  },
+  {
+    "id": "oc-score-follower-2026",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "deadline": "2026-12-01",
+    "fields": [
+      "music",
+      "experimental"
+    ],
+    "org": "Score Follower",
+    "place": "線上",
+    "source": "scorefol.io",
+    "status": "open",
+    "summary": "把作品做成跟譜影片在 YouTube 頻道發表的徵件，免費；截止日有 12/1 與 12/2 兩種寫法。",
+    "tags": [
+      "徵曲",
+      "線上發表",
+      "免費"
+    ],
+    "title": "Score Follower 2026 徵件（Follow My Score）",
+    "url": "https://scorefol.io/callforworks"
+  },
+  {
+    "id": "oc-seamus-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "electronic",
+      "sound"
+    ],
+    "org": "SEAMUS / LSU",
+    "place": "巴頓魯治，美國",
+    "source": "SEAMUS 2027",
+    "status": "verify",
+    "summary": "美國電子原聲音樂學會 2027 年會徵求作品，於路易斯安那州立大學舉辦。",
+    "tags": [
+      "電子原聲",
+      "研討會",
+      "徵曲"
+    ],
+    "title": "SEAMUS 2027 研討會徵件",
+    "url": "https://seamus2027.lsu.edu/?p=186"
+  },
+  {
+    "id": "oc-switch-overdrive-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "deadline": "2026-12-01",
+    "fields": [
+      "music",
+      "electronic",
+      "experimental"
+    ],
+    "org": "Switch~ Ensemble / Overdrive Festival",
+    "place": "紐約，美國",
+    "source": "scorefol.io",
+    "status": "open",
+    "summary": "徵求 3–7 位演奏者加科技／電子的室內樂作品，免報名費。",
+    "tags": [
+      "徵曲",
+      "電子室內樂",
+      "免費"
+    ],
+    "title": "Switch~ Ensemble × Overdrive Festival 徵曲",
+    "url": "https://forms.gle/pactbUXhc8NBSzAr9"
+  },
+  {
+    "id": "oc-tnmf-cdmx-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "deadline": "2026-12-01",
+    "fields": [
+      "music",
+      "experimental"
+    ],
+    "org": "Texas New Music Ensemble",
+    "place": "休士頓，美國／墨西哥城",
+    "source": "scorefol.io",
+    "status": "open",
+    "summary": "當代音樂節徵曲，報名免費，但入選後需付參與費（休士頓 2,000 美元、CDMX 1,500 美元）。",
+    "tags": [
+      "徵曲",
+      "音樂節",
+      "需參與費"
+    ],
+    "title": "Texas New Music Festival & CDMX Festival 徵曲",
+    "url": "https://www.tnme.org/"
+  },
+  {
+    "id": "oc-transmediale-lattice-labs-2027",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art",
+      "ai"
+    ],
+    "org": "transmediale",
+    "place": "線上／德國",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "transmediale 2027 的遠距研究實驗室，聚焦資料萃取與監控議題。",
+    "tags": [
+      "新媒體",
+      "遠距",
+      "研究實驗室"
+    ],
+    "title": "transmediale 2027 Lattice Labs：萃取與監控",
+    "url": "https://on-the-move.org/news/transmediale-2027-lattice-labs-extraction-and-surveillance-remote-germany"
+  },
+  {
+    "id": "oc-zkm-exoplanetary-voices",
+    "added": "2026-11-30",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "newmedia",
+      "art"
+    ],
+    "org": "ZKM 卡爾斯魯厄",
+    "place": "卡爾斯魯厄，德國",
+    "source": "ZKM",
+    "status": "verify",
+    "summary": "ZKM 以系外行星聲音為題的公開徵件，適合聲音藝術與科學跨域提案。",
+    "tags": [
+      "聲音藝術",
+      "ZKM",
+      "科學"
+    ],
+    "title": "ZKM Open Call：Exoplanetary Voices",
+    "url": "https://zkm.de/en/node/70881"
+  },
+  {
+    "id": "rs-bernheim-air-2027",
+    "added": "2026-11-30",
+    "category": "residency",
+    "fields": [
+      "art",
+      "sound"
+    ],
+    "org": "Bernheim Arboretum and Research Forest",
+    "place": "肯塔基，美國",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "森林與樹木園中的駐村，On the Move 音樂聲音類列出，適合田野錄音與生態聲音創作。",
+    "tags": [
+      "駐村",
+      "田野錄音",
+      "自然"
+    ],
+    "title": "Bernheim Arboretum 2027 駐村",
+    "url": "https://on-the-move.org/news/bernheim-arboretum-and-research-forest-artist-residence-programme-2027-usa"
+  },
+  {
+    "id": "in-colossal-dec-2026-opportunities",
+    "added": "2026-12-04",
+    "category": "industry",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "org": "Colossal",
+    "place": "國際",
+    "source": "Colossal",
+    "status": "verify",
+    "summary": "Colossal 每月整理的徵件、駐村與補助清單，可作為 12 月申請的快速索引。",
+    "tags": [
+      "機會整理",
+      "補助",
+      "駐村"
+    ],
+    "title": "Colossal：2026 年 12 月藝術家機會總整理",
+    "url": "https://thisiscolossal.com/2026/11/december-2026-opportunities-open-calls-residencies-grants-for-artists"
+  },
+  {
+    "id": "in-us-appeals-ai-training-fair-use",
+    "added": "2026-12-04",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "org": "Music Business Worldwide",
+    "place": "美國",
+    "source": "Music Business Worldwide",
+    "status": "verify",
+    "summary": "上訴法院在 Thomson Reuters 案否定 AI 訓練的合理使用抗辯，唱片與出版業視為對 Suno 等訴訟的利多。發布日期請確認。",
+    "tags": [
+      "版權",
+      "AI 訓練",
+      "判決"
+    ],
+    "title": "美國上訴法院駁回 AI 訓練合理使用抗辯（Thomson Reuters 案）",
+    "url": "https://www.musicbusinessworldwide.com/us-appeals-court-rejects-fair-use-defense-over-ai-training-as-thomson-reuters-wins-copyright-case-backed-by-riaa-and-nmpa/"
+  },
+  {
+    "id": "job-hoyoverse-senior-technical-audio-designer",
+    "added": "2026-12-04",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "org": "HoYoverse",
+    "place": "國際／遠端（依職缺）",
+    "source": "startup.jobs",
+    "status": "verify",
+    "summary": "米哈遊招募技術音效設計師，負責音訊中介軟體整合與聲音系統。",
+    "tags": [
+      "技術音效",
+      "Wwise",
+      "遊戲"
+    ],
+    "title": "Senior Technical Audio Designer",
+    "url": "https://startup.jobs/senior-technical-audio-designer-hoyoverse-2-6654647"
+  },
+  {
+    "id": "job-snk-sound-director-osaka",
+    "added": "2026-12-04",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound",
+      "music"
+    ],
+    "org": "SNK",
+    "place": "日本大阪",
+    "source": "Workable",
+    "status": "verify",
+    "summary": "SNK 招募遊戲音效／音樂總監，負責遊戲聲音方向與團隊管理。",
+    "tags": [
+      "遊戲音效",
+      "日本",
+      "管理職"
+    ],
+    "title": "Sound Director（大阪）",
+    "url": "https://apply.workable.com/snk/jobs/view/52075D5D38.md"
+  },
+  {
+    "id": "job-tencent-japan-senior-sound-designer",
+    "added": "2026-12-04",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "org": "Tencent Japan",
+    "place": "日本東京",
+    "source": "ResumeGeni",
+    "status": "verify",
+    "summary": "騰訊日本工作室招募資深遊戲音效設計師。",
+    "tags": [
+      "遊戲音效",
+      "東京",
+      "資深"
+    ],
+    "title": "Senior Sound Designer（東京）",
+    "url": "https://resumegeni.com/jobs/シニアサウンドデザイナーsenior-sound-designer-at-tencent-japan-tokyo-business-tower"
+  },
+  {
+    "id": "oc-british-council-sounds-unseen-2027",
+    "added": "2026-12-04",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "sound"
+    ],
+    "org": "British Council",
+    "place": "遠端／英國",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "英國文化協會的新音樂委託計畫，以遠端合作形式支持作曲與聲音創作者發展新作。截止日請至原頁確認。",
+    "tags": [
+      "委託創作",
+      "遠端",
+      "新音樂"
+    ],
+    "title": "Sounds Unseen 新音樂委託計畫 2027",
+    "url": "https://on-the-move.org/index%2Ephp/news/british-council-sounds-unseen-new-music-commissioning-programme-2027-remote"
+  },
+  {
+    "id": "oc-digital-art-expo-2027",
+    "added": "2026-12-04",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "Digital Art Expo",
+    "place": "國際",
+    "source": "ArtRabbit",
+    "status": "verify",
+    "summary": "數位藝術展覽徵件，收錄影像、互動與生成式作品。收費與截止日請至 ArtRabbit 頁面確認。",
+    "tags": [
+      "數位藝術",
+      "展覽徵件"
+    ],
+    "title": "Digital Art Expo 2027 國際徵件",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/october/digital-art-expo-2027"
+  },
+  {
+    "id": "oc-goethe-taiwan-mobility",
+    "added": "2026-12-04",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "music",
+      "sound"
+    ],
+    "org": "台北歌德學院",
+    "place": "台灣／德國",
+    "source": "Goethe-Institut Taipei",
+    "status": "verify",
+    "summary": "台北歌德學院提供台灣藝術工作者赴德交流的補助方案，適合音樂與聲音創作者申請。條件與時程見原頁。",
+    "tags": [
+      "補助",
+      "德國",
+      "交流"
+    ],
+    "title": "台北歌德學院 文化交流移動補助",
+    "url": "https://www.goethe.de/ins/tw/cn/kul/sup/mrua.html"
+  },
+  {
+    "id": "oc-musica-viva-2027",
+    "added": "2026-12-04",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "electronic",
+      "experimental"
+    ],
+    "org": "Miso Music Portugal",
+    "place": "葡萄牙里斯本",
+    "source": "Miso Music",
+    "status": "verify",
+    "summary": "Miso Music 主辦的當代／電子原音作曲比賽，入選作品於 Música Viva 音樂節演出。",
+    "tags": [
+      "作曲比賽",
+      "電子原音",
+      "葡萄牙"
+    ],
+    "title": "第 28 屆 Música Viva 2027 作曲比賽",
+    "url": "https://www.misomusic.me/concurso-composicoo-2027"
+  },
+  {
+    "id": "oc-naisa-still-here",
+    "added": "2026-12-04",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "experimental"
+    ],
+    "org": "NAISA（New Adventures in Sound Art）",
+    "place": "加拿大／線上",
+    "source": "CEC conference list",
+    "status": "verify",
+    "summary": "加拿大聲音藝術組織 NAISA 的徵件，收聲音作品與廣播類創作。主題與截止日見原公告。",
+    "tags": [
+      "聲音藝術",
+      "徵件",
+      "加拿大"
+    ],
+    "title": "NAISA「Still Here」作品徵件",
+    "url": "https://groups.google.com/g/cec-conference/c/BMtrymPROLs"
+  },
+  {
+    "id": "rs-edeiken-music-sound-2026-27",
+    "added": "2026-12-04",
+    "category": "residency",
+    "fields": [
+      "music",
+      "sound"
+    ],
+    "org": "Edeiken International Arts Foundation",
+    "place": "國際",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "針對音樂與聲音類別的駐村徵選，橫跨 2026–2027 年度梯次。申請狀態請先確認。",
+    "tags": [
+      "駐村",
+      "音樂",
+      "聲音"
+    ],
+    "title": "Edeiken 國際藝術基金會 音樂與聲音駐村 2026–2027",
+    "url": "https://on-the-move.org/index%2ephp/news/edeiken-international-arts-foundation-artist-residence-programme-2026-2027-music-and-sound"
+  },
+  {
+    "id": "rs-villa-filanda-sonic-connections-2027",
+    "added": "2026-12-04",
+    "category": "residency",
+    "fields": [
+      "sound",
+      "music",
+      "experimental"
+    ],
+    "org": "Villa Filanda Antonini",
+    "place": "義大利",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "以聲音實踐為核心的義大利鄉間駐村計畫，適合聲音藝術與實驗音樂創作者。日期與費用請見原頁。",
+    "tags": [
+      "駐村",
+      "聲音藝術",
+      "義大利"
+    ],
+    "title": "Sonic Connections 聲音駐村 2027",
+    "url": "https://www.on-the-move.org/news/villa-filanda-antonini-sonic-connections-residency-2027-italy"
+  },
+  {
+    "id": "ex-edc-thailand-2026-12",
+    "added": "2026-12-07",
+    "category": "exhibition",
+    "fields": [
+      "electronic",
+      "music"
+    ],
+    "org": "Insomniac",
+    "place": "泰國",
+    "source": "Insomniac",
+    "status": "verify",
+    "summary": "Insomniac 公布 EDC Thailand 十二月場陣容，含 Martin Garrix、Tiësto、DJ Snake 等；確切日期與地點請見官方公告。",
+    "tags": [
+      "EDC",
+      "東南亞",
+      "電子音樂節"
+    ],
+    "title": "EDC Thailand 2026（12 月）",
+    "url": "https://press.insomniac.com/blog/edc-thailand-announces-artist-lineup-for-december-2026-edition"
+  },
+  {
+    "id": "in-steam-next-fest-feb-2027-cancelled",
+    "added": "2026-12-07",
+    "category": "industry",
+    "fields": [
+      "game"
+    ],
+    "org": "Valve",
+    "place": "線上",
+    "source": "80.lv",
+    "status": "open",
+    "summary": "Valve 以送審量過大為由取消 2027 年 2 月的 Steam Next Fest，獨立遊戲的冬季曝光檔期出現空缺，需改找其他展會或平台活動。",
+    "tags": [
+      "Steam",
+      "獨立遊戲",
+      "行銷檔期"
+    ],
+    "title": "Valve 取消 2027 年 2 月 Steam Next Fest",
+    "url": "https://80.lv/articles/steam-next-fest-february-2027-cancelled-as-valve-struggles-with-game-submissions"
+  },
+  {
+    "id": "job-eit-redpro-project-manager",
+    "added": "2026-12-07",
+    "category": "job",
+    "fields": [
+      "art"
+    ],
+    "org": "EIT Culture & Creativity",
+    "place": "遠端",
+    "source": "On the Move",
+    "status": "open",
+    "summary": "協助教育總監推動 Horizon Europe RED&Pro 計畫的專案經理職缺，屬文化創意領域的歐盟計畫管理工作。",
+    "tags": [
+      "遠端",
+      "專案管理",
+      "歐盟"
+    ],
+    "title": "EIT Culture & Creativity RED&Pro 專案經理（遠端）",
+    "url": "https://www.on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote"
+  },
+  {
+    "id": "oc-cms-2027-intl-call-for-scores",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "music"
+    ],
+    "org": "The College Music Society",
+    "place": "國際",
+    "source": "College Music Society",
+    "status": "verify",
+    "summary": "CMS 2027 國際會議的作曲徵件，入選作品於會議演出；編制與截止日以官方頁為準。",
+    "tags": [
+      "作曲",
+      "Call for Scores",
+      "學術會議"
+    ],
+    "title": "College Music Society 2027 國際作品徵件",
+    "url": "https://www.music.org/2027-intl-call-for-scores.html"
+  },
+  {
+    "id": "oc-in-situ-immersive-lab-3rd",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "org": "IN SITU",
+    "place": "歐洲／線上",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "IN SITU 第三輪徵件，對象為在公共空間創作的新銳藝術家，提供線上輔導與沉浸式實驗室。",
+    "tags": [
+      "公共空間",
+      "工作坊",
+      "新銳"
+    ],
+    "title": "IN SITU 公共空間創作者線上輔導與沉浸式工作坊（第三輪）",
+    "url": "https://www.on-the-move.org/news/situ-online-support-and-immersive-lab-emerging-artists-creating-public-space-3rd-call"
+  },
+  {
+    "id": "oc-itchio-new-games-festival-2027",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "game"
+    ],
+    "org": "itch.io",
+    "place": "線上",
+    "source": "GamingOnLinux",
+    "status": "open",
+    "summary": "itch.io 首次舉辦新作／試玩版節慶，2027 年 2 月下旬登場；首發作品或重大更新皆可報名，需附 AI 使用揭露。",
+    "tags": [
+      "itch.io",
+      "Demo",
+      "AI 揭露"
+    ],
+    "title": "itch.io「New games, demos and more」節慶徵件",
+    "url": "https://www.gamingonlinux.com/2026/12/after-steam-next-fest-cancellation-indie-store-itch-io-is-going-to-run-their-own/"
+  },
+  {
+    "id": "oc-liepaja-atmospheric-waves-2027",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "music",
+      "experimental"
+    ],
+    "org": "Liepāja 2027",
+    "place": "拉脫維亞利耶帕亞",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "2027 歐洲文化之都利耶帕亞為 Atmospheric Waves 音樂節徵集演出／計畫，適合聲音與實驗音樂創作者。",
+    "tags": [
+      "歐洲文化之都",
+      "音樂節",
+      "拉脫維亞"
+    ],
+    "title": "Liepāja 2027 歐洲文化之都「Atmospheric Waves」音樂節徵件",
+    "url": "https://www.on-the-move.org/index%2Ephp/news/liepaja-ecoc-2027-call-festival-atmospheric-waves-latvia"
+  },
+  {
+    "id": "oc-lit-ars-electronica-call-2027",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art",
+      "ai"
+    ],
+    "org": "JKU LIT × Ars Electronica",
+    "place": "奧地利林茲",
+    "source": "JKU",
+    "status": "verify",
+    "summary": "林茲大學 LIT 與 Ars Electronica 合作的研究／藝術計畫補助徵件，資格（多需與 JKU 合作）與截止日請見官方 PDF。",
+    "tags": [
+      "Ars Electronica",
+      "補助",
+      "科技藝術"
+    ],
+    "title": "LIT Ars Electronica Call 2027",
+    "url": "https://www.jku.at/fileadmin/gruppen/410/LIT_Ars_Electronica_Call/AE27_LIT_Ars_Electronica_Call_2027.pdf"
+  },
+  {
+    "id": "oc-memphis-composers-institute-2027",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "music"
+    ],
+    "org": "University of Memphis",
+    "place": "美國孟菲斯",
+    "source": "University of Memphis",
+    "status": "verify",
+    "summary": "孟菲斯大學作曲家研習營 2027 的報名徵件，入選者有作品排練與演出機會。",
+    "tags": [
+      "作曲",
+      "研習營",
+      "美國"
+    ],
+    "title": "Memphis Composers Institute 2027",
+    "url": "https://www.memphis.edu/music/community/festivals/memphis_composers_institute/mci.php"
+  },
+  {
+    "id": "oc-ortung-15-schwabach-2027",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "end": "2027-08-24",
+    "fields": [
+      "art"
+    ],
+    "org": "Schwabach City",
+    "place": "德國施瓦巴赫",
+    "source": "On the Move",
+    "start": "2027-08-07",
+    "status": "verify",
+    "summary": "施瓦巴赫市為 Ortung 15 藝術雙年展（2027/8/7–8/24）徵件，並頒發 Schwabach 藝術獎。",
+    "tags": [
+      "德國",
+      "雙年展",
+      "藝術獎"
+    ],
+    "title": "Ortung 15 雙年展暨 Schwabach 藝術獎徵件",
+    "url": "https://www.on-the-move.org/news/schwabach-ortung-15-competition-schwabach-art-prize-germany"
+  },
+  {
+    "id": "oc-oto-dar-jacir-prize",
+    "added": "2026-12-07",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "experimental",
+      "art"
+    ],
+    "org": "Cafe OTO × Dar Jacir",
+    "place": "英國倫敦／伯利恆",
+    "source": "e-flux",
+    "status": "verify",
+    "summary": "倫敦實驗音樂場館 Cafe OTO 與 Dar Jacir 合辦的獎項，支持巴勒斯坦藝術家的聲音與實驗創作；資格與期限見 e-flux。",
+    "tags": [
+      "Cafe OTO",
+      "實驗音樂",
+      "獎項"
+    ],
+    "title": "OTO Award × Dar Jacir 巴勒斯坦藝術獎",
+    "url": "https://www.e-flux.com/announcements/672066/oto-award-x-dar-jacir-palestinian-art-prize"
+  },
+  {
+    "id": "rs-delfina-new-media-usa-canada-2027",
+    "added": "2026-12-07",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "Delfina Foundation",
+    "place": "英國倫敦",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "倫敦 Delfina Foundation 為美國與加拿大的新媒體藝術家開設的駐村計畫；申請資格與截止日請至原頁確認。",
+    "tags": [
+      "倫敦",
+      "新媒體",
+      "駐村"
+    ],
+    "title": "Delfina Foundation 新媒體藝術家駐村（美國／加拿大）",
+    "url": "https://on-the-move.org/news/delfina-foundation-residency-new-media-artists-usa-and-canada-uk"
+  },
+  {
+    "id": "rs-videotage-sci-2027",
+    "added": "2026-12-07",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "Videotage × Stimuleringsfonds",
+    "place": "香港",
+    "source": "Stimuleringsfonds",
+    "status": "verify",
+    "summary": "荷蘭創意產業基金與香港錄映太奇合辦的媒體藝術駐村徵件，主要開放荷蘭創作者，可作為亞洲錄像機構駐村的參考。",
+    "tags": [
+      "香港",
+      "錄像藝術",
+      "駐村"
+    ],
+    "title": "Videotage 香港駐村 2027（荷蘭 SCI 徵件）",
+    "url": "https://cms.stimuleringsfonds.nl/storage/media/SCI_Open-Call-Residency-Videotage-2027.pdf"
+  },
+  {
+    "id": "rs-visual-studies-workshop-2027",
+    "added": "2026-12-07",
+    "category": "residency",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "org": "Visual Studies Workshop",
+    "place": "美國紐約州羅徹斯特",
+    "source": "On the Move",
+    "status": "verify",
+    "summary": "以影像、出版與媒體實踐為主的駐村，提供工作空間與資源；條件與時程以官方公告為準。",
+    "tags": [
+      "美國",
+      "影像",
+      "駐村"
+    ],
+    "title": "Visual Studies Workshop Project Space 駐村 2027",
+    "url": "https://on-the-move.org/index%2ephp/news/visual-studies-workshop-project-space-residency-2027-usa"
+  }
 ]

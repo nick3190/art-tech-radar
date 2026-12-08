@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-23",
+  "projects": [
+    {
+      "difficulty": 4,
+      "expansion": "多聲道巡演版、觀眾投票影響 agent 立場",
+      "fit": "結合聲音作曲與 agent 媒材，適合 C-LAB、國藝會科技藝術補助與 CTM 類音樂節",
+      "monetization": "補助、委託演出費、展演授權",
+      "mvp": "3 個 agent、10 分鐘雙聲道版本，現場投影對話文字",
+      "name": "議事代理人歌劇",
+      "pitch": "多個 LLM agent 依真實公聽會逐字稿辯論，發言即時轉為人聲合成與電子配器，觀眾聽見『機器的民主』。",
+      "risk": "LLM 輸出不可控需設護欄；語音延遲影響節奏",
+      "scale": "中型展演",
+      "stack": "多 agent 框架、TTS／歌聲合成、Max/MSP 或 SuperCollider、多聲道擴聲",
+      "time": "4–6 個月"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "參考曲比對、批次專輯檢查、DAW 外掛",
+      "fit": "直接運用混音專業，客群為獨立音樂人與小工作室",
+      "monetization": "每首計費或月費訂閱",
+      "mvp": "單檔上傳、LUFS／True Peak／頻譜報告與文字建議",
+      "name": "混音交付檢查 Agent",
+      "pitch": "上傳 stems 或母帶，agent 檢查響度、峰值、相位、串流平台規格並產出可讀的修改建議。",
+      "risk": "建議品質需專業校準；與 iZotope 等既有工具競爭",
+      "scale": "個人 SaaS",
+      "stack": "Python（pyloudnorm、librosa）、LLM 報告生成、Next.js、Stripe",
+      "time": "6–8 週"
+    },
+    {
+      "difficulty": 4,
+      "expansion": "Asset Store 販售、與獨立團隊合作",
+      "fit": "結合遊戲音樂與互動設計，可帶到 Indie Game Award、gamescom latam",
+      "monetization": "外掛授權、客製整合",
+      "mvp": "一個 NPC 的小型可玩 demo，三種關係狀態對應三套音樂層",
+      "name": "會記得你的 NPC 聲音系統",
+      "pitch": "Godot／Unity 外掛：NPC agent 依玩家歷史改變台詞語氣與配樂動機，讓聲音隨關係演化。",
+      "risk": "本地推論效能；遊戲引擎版本相容",
+      "scale": "獨立遊戲工具",
+      "stack": "Godot/Unity、FMOD/Wwise、輕量本地 LLM、狀態記憶",
+      "time": "3–4 個月"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "多人線上 jam、演出錄影社群",
+      "fit": "web 與電子音樂交集，適合 algorave 演出與 Awwwards 類展示",
+      "monetization": "工作坊、演出邀約、Pro 版",
+      "mvp": "單頁：使用者寫一軌，agent 生成對應伴奏軌",
+      "name": "Live coding 共演 Agent",
+      "pitch": "瀏覽器內的 Strudel／Hydra 夥伴，聽你正在打的 pattern 並即時回應、提出變奏，人機共演。",
+      "risk": "API 延遲需預先生成；授權與成本控制",
+      "scale": "網頁互動作品／工具",
+      "stack": "Strudel、Hydra、Web Audio、WebGPU 視覺、LLM API",
+      "time": "6–10 週"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "整合 Soundminer／Reaper、團隊共享庫",
+      "fit": "了解音效工作流程，可賣給遊戲音效師與素材商",
+      "monetization": "一次買斷或訂閱",
+      "mvp": "拖入資料夾，輸出 UCS 檔名與 CSV metadata",
+      "name": "遊戲音效素材標註 Agent",
+      "pitch": "自動為音效庫檔案依 UCS 規範命名、分類、寫描述與關鍵字，省下素材整理時間。",
+      "risk": "分類準確度；需大量測試樣本",
+      "scale": "小型工具",
+      "stack": "CLAP 音訊嵌入、LLM、Python 桌面或 web app",
+      "time": "4–6 週"
+    }
+  ],
+  "summary": "Agent 正從企業流程走入創作工具：DAW 內建 agent、遊戲 NPC 行為引擎、多代理協作編排成為主流話題。對台灣聲音創作者而言，機會在「把 agent 當作品媒材」與「為創作者做窄而深的付費工具」。",
+  "trends": [
+    {
+      "note": "FL Studio 可由聊天 agent 直接操作，製作流程的自動化從外掛轉為原生功能。",
+      "title": "DAW 開始內建 agent",
+      "url": "https://www.musicradar.com/music-tech/you-can-now-control-fl-studio-with-an-ai-chatbot-from-inside-the-daw"
+    },
+    {
+      "note": "Owlchemy 採用 Artificial Agency 行為引擎打造可即時反應的角色。",
+      "title": "Agentic NPC 進入 XR 遊戲",
+      "url": "https://gamesbeat.com/owlchemy-taps-artificial-agency-for-agentic-ai-characters-in-dimensional-double-shift-xr-game/"
+    },
+    {
+      "note": "Google Cloud 將 agent 定位為遊戲開發下一階段，QA、內容生成將先被改變。",
+      "title": "雲端業者推自主 agent 參與遊戲開發",
+      "url": "https://www.pocketgamer.biz/google-cloud-unveils-autonomous-ai-agents-as-next-phase-of-game-development"
+    },
+    {
+      "note": "Deloitte 預測 agent orchestration 是 2026 關鍵，單一助理轉向多 agent 分工。",
+      "title": "多代理編排成企業焦點",
+      "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/ai-agent-orchestration.html"
+    },
+    {
+      "note": "2026 全國文化會議提出新施政藍圖，科技與文化內容仍是補助主軸。",
+      "title": "台灣文化政策 3T、3I",
+      "url": "https://cna.com.tw/news/acul/202609200181.aspx"
+    }
+  ]
+}

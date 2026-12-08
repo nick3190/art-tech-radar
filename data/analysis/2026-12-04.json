@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "projects": [
+    {
+      "difficulty": 4,
+      "expansion": "觀眾手機投票改變 agent 性格；巡演版本與工作坊。",
+      "fit": "結合作曲背景與音樂社會學對『協作過程』的關注，適合投 C-LAB、Ars Electronica、MUTEK。",
+      "monetization": "展演委託費、補助、工作坊收費。",
+      "mvp": "兩個 agent + 一位真人樂手的 10 分鐘即興，錄成影片做作品集。",
+      "name": "Agent 合奏團：多代理即興演出",
+      "pitch": "多個各有音樂個性的 agent 透過 MIDI／OSC 與真人樂手即興對話，觀眾可看見 agent 間的『討論』投影。",
+      "risk": "即時延遲與不穩定；需設計失誤時的音樂退路。",
+      "scale": "展演作品（1–3 人）",
+      "stack": "Claude/LLM API、Max/MSP 或 SuperCollider、OSC、TouchDesigner 視覺",
+      "time": "3–4 個月"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "團體方案給藝術行政、學校系所授權。",
+      "fit": "直接接上雷達資料庫，自己就是第一個使用者。",
+      "monetization": "單次 NT$300／月訂閱 NT$490。",
+      "mvp": "選一筆徵件 → 產出中英計畫書草稿與檢查清單。",
+      "name": "徵件申請書 Agent（藝術家版）",
+      "pitch": "輸入作品集與 CV，agent 自動比對截止日、改寫各徵件要求的計畫書與預算草稿。",
+      "risk": "徵件規則差異大，需人工校對；避免宣稱代寫保證入選。",
+      "scale": "SaaS 小工具",
+      "stack": "Next.js、Claude API、雷達 items.json、Stripe",
+      "time": "4–6 週"
+    },
+    {
+      "difficulty": 4,
+      "expansion": "Asset Store 販售、客製配樂接案。",
+      "fit": "作曲者掌握分軌設計，可同時賣工具與配樂服務。",
+      "monetization": "外掛 US$29–49、配樂委託。",
+      "mvp": "一個 demo 關卡 + 三層分軌自動切換，上架 itch.io。",
+      "name": "遊戲動態配樂 Agent 外掛",
+      "pitch": "Unity／Godot 外掛，agent 讀取遊戲狀態（戰鬥、探索、血量）即時重組作曲家預錄的分軌。",
+      "risk": "中介軟體整合成本；需確保離線可運作。",
+      "scale": "開發者工具",
+      "stack": "Godot/Unity C#、FMOD 或 Wwise、輕量 LLM 或規則引擎",
+      "time": "2–3 個月"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "開放訂閱電子報、NFT 以外的實體黑膠年度選輯。",
+      "fit": "網頁互動 + 聲音，適合 Awwwards 投稿與作品集曝光。",
+      "monetization": "贊助、年度選輯販售、品牌合作聲景。",
+      "mvp": "30 天連續生成並存檔的網頁。",
+      "name": "網頁聲景日記：agent 每日作曲",
+      "pitch": "agent 每天依城市天氣、新聞情緒生成一段短聲景，網頁以 WebGPU 視覺呈現並可收藏。",
+      "risk": "生成品質一致性；資料來源授權。",
+      "scale": "網頁互動作品",
+      "stack": "Web Audio、Tone.js、WebGPU/three.js、排程 agent、Vercel",
+      "time": "1–2 個月"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "多樂團後台、數據報表。",
+      "fit": "對應 Digiday 報導的需求，台灣獨立樂團圈可直接推廣。",
+      "monetization": "每團月費 NT$600–1,500。",
+      "mvp": "Discord 機器人：演出資訊問答 + 預購登記。",
+      "name": "粉絲互動 Agent（獨立音樂人）",
+      "pitch": "替獨立樂團管理 IG／Discord 回覆、演出提醒與周邊預購，風格由音樂人調教。",
+      "risk": "平台 API 限制；回覆失真需人工審核。",
+      "scale": "服務型工具",
+      "stack": "Discord bot、Meta Graph API、Claude API、Notion/Sheets",
+      "time": "3–4 週"
+    }
+  ],
+  "summary": "Agent 正從單一聊天助理轉為能自主操作引擎與工作流程的「代理層」：Roblox、Ramen Aura 把 agent 直接嵌進遊戲開發，Soundverse 等音樂平台則把生成、分軌、授權打包成工具鏈。台灣 2027 科技預算創新高並加碼主權 AI，文化科技補助可望隨之擴張。",
+  "trends": [
+    {
+      "note": "agent 可代為生成與修改遊戲內容，降低 UGC 遊戲門檻。",
+      "title": "Roblox 推出 agentic AI 創作工具",
+      "url": "https://www.pocketgamer.biz/roblox-launches-agentic-ai-tools-to-speed-up-game-development-workflows/"
+    },
+    {
+      "note": "編輯器內 agent 正成為遊戲工作室的標配。",
+      "title": "Ramen Aura 升級，直接協助 Unreal／Unity",
+      "url": "https://gamesbeat.com/?p=327746"
+    },
+    {
+      "note": "AI 音樂平台走向一站式工具鏈，創作者需找差異化。",
+      "title": "Soundverse 秋季發表：模型、工具與 app 全線",
+      "url": "https://www.soundverse.ai/blog/article/soundverse-fall-2026-launches"
+    },
+    {
+      "note": "agent 接手社群回覆與粉絲經營，是音樂人可直接採用的場景。",
+      "title": "創作者用 agentic AI 管理粉絲互動",
+      "url": "https://digiday.com/media/creators-turn-to-agentic-ai-to-manage-fan-engagement"
+    },
+    {
+      "note": "加碼主權 AI 與算力，留意文化部、國科會相關跨域補助。",
+      "title": "台灣 2027 科技預算 1,823 億創新高",
+      "url": "https://news.cnyes.com/news/id/6561216"
+    }
+  ]
+}

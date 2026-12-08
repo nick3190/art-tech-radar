@@ -1,14 +1,90 @@
-{"date":"2026-11-20","summary":"AI agent 的焦點已從聊天轉為執行完整流程，企業端偏好受監管、可驗證的多代理系統；創作產業的 AI 音樂付費市場已具規模，但版權仍是最大變數。對個人或小團隊來說，最務實的切入點是「垂直、資料可驗證、可直接收費」的工作流 agent，其次是把 agent 當作品媒材的展演委託案。",
-"trends":[
-{"title":"從單一助理到受監管的多代理系統","note":"2026 的主線是多代理協作、協定標準（如 MCP）與治理機制，代理開始跑完整流程並觸發實際動作。","url":"https://dev.to/agentsindex/ai-agent-trends-2026-what-leaders-need-to-know-4l5h"},
-{"title":"AI 音樂已有付費規模","note":"L.E.K. 11/18 報告：某 AI 音樂平台 10 月破 200 萬付費訂閱、ARR 3 億美元；Ditto 調查 47% 獨立音樂人用 AI 做音樂。","url":"https://www.lek.com/insights/music-and-radio/how-ai-reshaping-economics-music-industry"},
-{"title":"資本押注音樂代理，訴訟未解","note":"Suno 在版權訴訟中仍再募 4 億美元；音訊產品轉向授權、agent 驅動的模式。","url":"https://aiagentstore.ai/ai-agent-news/topic/creative-industries/2026-09-15"},
-{"title":"創意 agent 從輔助走到整案編排","note":"代理工具開始負責整個行銷活動或產品流程，不只單點生成。","url":"https://aiagentstore.ai/ai-agent-news/topic/creative-industries/2026-09-15"},
-{"title":"台灣：文化科技政策與企業代理平台","note":"文化部 TTXC 2026 以「AI 次元：共生時代」為題，19 天近百萬人次；台灣大推企業 AI Agent 平台 MyAgent。","url":"https://www.ey.gov.tw/File/ABEEED365C7675EC?A=C"},
-{"title":"創作者想要懂自己風格的 agent","note":"調查中 85% 創作者願意使用能學習自身創作風格的 AI agent（自陳數據）。","url":"https://magichour.ai/blog/generative-ai-creative-economy-stats"}],
-"projects":[
-{"name":"藝術家機會雷達 SaaS","pitch":"把這個雷達產品化：代理每日抓徵件／駐村／補助，依使用者媒材與資歷篩選並提醒截止。","difficulty":2,"scale":"個人～2 人","time":"4–6 週","fit":"你已有可運作的雛形與自用需求，可直接驗證。","stack":"排程 agent + 網頁搜尋 + 資料庫 + Next.js 前端 + Email/LINE 通知","mvp":"台灣徵件與駐村 100% 覆蓋、個人化篩選、截止前 14／3 天提醒。","expansion":"加入申請書草稿、港澳星馬華語圈、藝術村與學校的機構版。","monetization":"個人訂閱月費制；機構授權年費；徵件方付費置頂（需明確標示）。","risk":"來源格式常變，需人工抽查；免費資訊易被模仿，價值在篩選準確度。"},
-{"name":"徵件申請書助理 Agent","pitch":"讀簡章 PDF，拆出資格與繳件清單，依作品集與過往文件草擬計畫書、自述、預算表，並逐項檢查缺件。","difficulty":3,"scale":"1–3 人","time":"6–10 週","fit":"申請文件是藝術家最耗時的環節，與雷達可串成一條龍。","stack":"PDF 解析 + 個人作品資料庫（RAG）+ 文件產生 + 檢查清單","mvp":"支援文化部、國藝會、C-LAB 三種格式的需求拆解與草稿。","expansion":"英文國際徵件、推薦信請託信、錄取率回饋學習。","monetization":"按件計費或與雷達綁訂閱；藝術行政工作室 B2B 方案。","risk":"需讓使用者保有作者聲音；評審可能反感模板化文字。"},
-{"name":"多代理即時聲音裝置","pitch":"把 agent 當作品媒材：多個代理讀取空間感測與觀眾行為，彼此協商後即時生成聲音與燈光。","difficulty":4,"scale":"創作團隊 2–4 人","time":"3–6 個月","fit":"直接對應聲音創作背景；真鍋大度中美館個展證明此方向有展演需求。","stack":"LLM agents（低延遲小模型）+ OSC + Max/MSP 或 SuperCollider + TouchDesigner + 感測器","mvp":"單一展間、3 個代理、可運作 8 小時不中斷的版本。","expansion":"巡迴版、品牌空間委託、表演版本。","monetization":"展演委託費、文化部科技藝術補助（每案上限 500 萬）、國際藝術節邀演。","risk":"即時延遲與長時間穩定性；推論成本需地端化控制。"},
-{"name":"獨立音樂人發行營運 Agent","pitch":"自動整理 metadata、credits 與版權資訊，檢查發行前錯誤，排程上架與社群文案。","difficulty":3,"scale":"1–3 人","time":"2–3 個月","fit":"產業正需要處理大量發行的 rights／credits 檢查，且你熟悉創作端痛點。","stack":"代理 + 發行商 API + 試算表／資料庫 + 社群排程","mvp":"單曲發行檢查表與自動 metadata 填寫。","expansion":"版稅對帳、演出檔期、粉絲經營。","monetization":"月費或每次發行計費；廠牌批次方案。","risk":"各平台 API 權限受限；涉及版稅金額需嚴格人工確認。"},
-{"name":"展覽導覽與近用 Agent","pitch":"替美術館與展演單位做語音／文字導覽代理，支援非視覺導覽、多語與觀眾提問。","difficulty":3,"scale":"小團隊 3–5 人","time":"2–4 個月","fit":"台灣場館正積極導入科技與近用服務，屬可標案的 B2B 市場。","stack":"RAG（展覽文本）+ 語音合成／辨識 + 網頁或 App + 後台","mvp":"單一展覽、中英雙語、離線可用的網頁導覽。","expansion":"場館 SaaS、觀眾數據分析、團體導覽排程。","monetization":"政府與場館標案、年度維運費。","risk":"標案週期長；內容正確性需策展方審核。"}]}
+{
+  "date": "2026-12-07",
+  "projects": [
+    {
+      "difficulty": 4,
+      "expansion": "多展間聯網；可出售授權給美術館當導覽系統",
+      "fit": "結合聲音藝術與科技藝術補助（國藝會、C-LAB），適合 Ars Electronica、EMAP 這類徵件",
+      "monetization": "展演委託費、補助、裝置授權",
+      "mvp": "單一房間、4 支麥克風、3 種聲景狀態切換＋語音旁白",
+      "name": "Agent 聲音導覽員：會聆聽的展場",
+      "pitch": "用麥克風陣列收展場即時聲響，交給 agent 判讀人流與情緒，即時改寫導覽語音與環境聲；agent 本身就是作品媒材。",
+      "risk": "現場收音隱私、延遲、模型誤判",
+      "scale": "中型裝置，1–2 人＋技術協力",
+      "stack": "Max/MSP 或 SuperCollider、Python agent、Whisper／音訊分類模型、OSC",
+      "time": "8–12 週"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "加入徵件雷達資料、宣傳素材剪輯",
+      "fit": "Steam Next Fest 取消後檔期分散，開發者需要有人幫忙追蹤",
+      "monetization": "每月訂閱 US$9–19；專案單次方案",
+      "mvp": "支援 itch.io、Steam、3 個主要展會的檢查清單＋文案產生",
+      "name": "Demo 發行助理（itch／Steam 檔期 agent）",
+      "pitch": "獨立遊戲開發者輸入專案資料，agent 自動整理各平台節慶檔期與規則（含 AI 揭露），產生商店頁文案、devlog 與報名檢查清單。",
+      "risk": "平台規則常變，需要持續維護；同類工具競爭",
+      "scale": "SaaS，1 人可維護",
+      "stack": "Next.js、Claude API、排程爬取、Stripe",
+      "time": "3–4 週"
+    },
+    {
+      "difficulty": 4,
+      "expansion": "Unity／Godot 外掛；接案平台",
+      "fit": "結合遊戲引擎 agent 化與遊戲音樂專業，是作曲家的差異化服務",
+      "monetization": "按專案報價配樂＋工具授權",
+      "mvp": "支援 HTML5 遊戲；輸出事件時間軸＋3 層音樂 stem 草稿",
+      "name": "Agent 測玩配樂：遊戲 playtest 自動配音軌",
+      "pitch": "讓 agent 自動玩網頁遊戲原型、記錄節奏與事件，再生成對應的動態配樂分層與 Wwise／FMOD 事件表，交給作曲家修改。",
+      "risk": "不同遊戲結構差異大；生成音樂品質需人工把關",
+      "scale": "工具＋外包服務",
+      "stack": "Playwright／遊戲 agent、Python、MIDI 生成、FMOD Studio API",
+      "time": "6–10 週"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "展場版本；學校教案授權",
+      "fit": "呼應主權 AI 語料與文博會的原創論述，可投文化部、國藝會、Awwwards",
+      "monetization": "補助、委託案、教育授權",
+      "mvp": "3 個角色、單一場景、對話觸發 5 種聲景",
+      "name": "在地語料 Agent 劇場（網頁互動）",
+      "pitch": "以台灣口述歷史／地方語料作為 agent 的記憶，觀眾在網頁與多個角色 agent 對話，對話即時驅動 WebGPU 視覺與聲音。",
+      "risk": "語料授權、AI 生成內容誤植史實",
+      "scale": "網頁作品，2 人",
+      "stack": "Three.js／WebGPU、Tone.js、LLM agent＋向量資料庫",
+      "time": "6–8 週"
+    }
+  ],
+  "summary": "本週 agent 動態集中在遊戲開發：Roblox、Unity、Google Cloud、Playgama 都在推「能自己規劃、建置、測試」的 agent 工具；Steam Next Fest 取消後 itch.io 接手辦節，並要求 AI 揭露，透明度正變成發行門檻。台灣方面，數發部的主權 AI 語料庫與文博會「第零位元」都在討論 AI 時代的原創性。",
+  "trends": [
+    {
+      "note": "Roblox Studio 讓助理自己規劃、建置、測試；Unity 6 內建 AI 套件，獨立團隊的原型週期正在縮短。",
+      "title": "遊戲引擎全面 agent 化",
+      "url": "https://about.roblox.com/newsroom/2026/04/roblox-studio-going-agentic"
+    },
+    {
+      "note": "Playgama 推出讓 agent 分析數據並自動修改 HTML5 遊戲的工具，網頁遊戲迭代進入自動化。",
+      "title": "Agent 自動優化上架遊戲",
+      "url": "https://gamesbeat.com/playgama-launches-a-suite-of-tools-that-lets-ai-agents-analyze-refine-and-update-games-on-their-own/"
+    },
+    {
+      "note": "itch.io 新節慶允許生成式 AI，但必須揭露並禁止大量 AI 灌頁；作品標示與流程透明正成為上架條件。",
+      "title": "平台要求 AI 揭露",
+      "url": "https://www.gamingonlinux.com/2026/12/after-steam-next-fest-cancellation-indie-store-itch-io-is-going-to-run-their-own/"
+    },
+    {
+      "note": "雲端廠商把 agent 包裝成遊戲工作室的營運與開發工具，B2B 服務需求上升。",
+      "title": "Google Cloud：自主 agent 是遊戲開發的下一階段",
+      "url": "https://www.pocketgamer.biz/google-cloud-unveils-autonomous-ai-agents-as-next-phase-of-game-development"
+    },
+    {
+      "note": "數發部推動繁中主權 AI 語言資料庫，未來可作為在地文化內容 agent 的資料基礎。",
+      "title": "台灣主權 AI 語料庫",
+      "url": "https://udn.com/news/story/5613/9152250"
+    },
+    {
+      "note": "文化部門把「人的原創起點」當成 AI 時代的論述主軸，創作者的提案可以往這個方向對齊。",
+      "title": "文博會「第零位元」：AI 無法取代的第一個念頭",
+      "url": "https://udn.com/news/story/6885/9614608"
+    }
+  ]
+}

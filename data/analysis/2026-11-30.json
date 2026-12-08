@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "projects": [
+    {
+      "difficulty": 3,
+      "expansion": "多 agent 合奏、展場多聲道版本、觀眾指定網址",
+      "fit": "結合聲音藝術與 agentic web 議題，適合 C-LAB、transmediale 類徵件",
+      "monetization": "展演委託費、補助、裝置授權",
+      "mvp": "單一 agent 巡遊 5 個網站，DOM 事件對應 8 種聲音層，線上直播頁",
+      "name": "網頁上的 Agent 聲音巡遊者",
+      "pitch": "讓一群 agent 在真實網站間瀏覽，把所見的頁面結構、點擊與等待即時轉成聲音，觀眾透過網頁聆聽『agent 眼中的網路』。",
+      "risk": "網站封鎖自動化、隱私與條款問題，需限定白名單網站",
+      "scale": "個人＋1 位前端",
+      "stack": "Playwright／瀏覽器 agent、Web Audio API、Tone.js、WebSocket",
+      "time": "6–8 週"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "Wwise 專案檔解析、自動修正與重新命名、團隊方案",
+      "fit": "直接對應遊戲音效外包工作者的痛點，可向獨立團隊收費",
+      "monetization": "按次 / 月訂閱（個人 US$9、工作室 US$29）",
+      "mvp": "支援 WAV 批次檢查與 CSV／PDF 報告，3 種規格範本",
+      "name": "遊戲音效交付規格檢查器",
+      "pitch": "上傳整包遊戲音效，agent 依 Wwise／FMOD 與平台規格檢查響度、取樣率、命名、循環點與缺漏，產出修正清單。",
+      "risk": "規格各家不同、需持續維護範本；與「混音交付檢查」區隔在遊戲中介軟體",
+      "scale": "個人",
+      "stack": "Python、pyloudnorm、librosa、LLM 產報告、簡單網頁上傳介面",
+      "time": "3–4 週"
+    },
+    {
+      "difficulty": 4,
+      "expansion": "多人合奏模式、Steam 版、關卡編輯器",
+      "fit": "遊戲＋網頁互動＋作曲，可投 IGF、Taipei Game Show、itch.io game jam",
+      "monetization": "itch.io／Steam 售價、原聲帶、平台廣告分潤",
+      "mvp": "3 個關卡、1 個會說話的 NPC、動態配樂兩層",
+      "name": "Agent 主持的網頁音樂遊戲",
+      "pitch": "瀏覽器音樂解謎遊戲，關卡由 agent 根據玩家演奏即時改寫，NPC 會評論並改變配樂。",
+      "risk": "LLM 延遲與成本、玩家輸入難以預期",
+      "scale": "2–3 人",
+      "stack": "WebGPU／Three.js、Web Audio、LLM 小模型、Playgama 或 itch.io 發佈",
+      "time": "3 個月"
+    },
+    {
+      "difficulty": 2,
+      "expansion": "跨排練進度追蹤、自動 setlist、練團室合作",
+      "fit": "呼應使用者重視的關係性音樂製作過程，台灣獨立樂團市場夠大",
+      "monetization": "樂團月費 NT$150–300、練團室 B2B 方案",
+      "mvp": "上傳 1 小時錄音 → 分段清單＋文字摘要推送 LINE",
+      "name": "樂團排練錄音整理 Agent",
+      "pitch": "把排練錄音丟進去，agent 自動切段、標記哪首歌哪一段、整理問題與進步，傳到樂團群組。",
+      "risk": "音質差導致辨識不準；隱私需本地處理選項",
+      "scale": "個人",
+      "stack": "Whisper、音訊指紋／段落偵測、LLM 摘要、LINE Bot",
+      "time": "4 週"
+    },
+    {
+      "difficulty": 3,
+      "expansion": "場館 SaaS、預錄作品口述影像",
+      "fit": "文化部近用政策與國際觀眾需求，可申請補助",
+      "monetization": "場館按場收費、補助",
+      "mvp": "一場演出試行，中英字幕＋10 類聲音事件描述",
+      "name": "展演現場的 Agent 字幕與口述影像",
+      "pitch": "為實驗音樂與聲音展演即時生成多語字幕與聲音描述，提升聽障與外籍觀眾近用。",
+      "risk": "與「展覽導覽與近用 Agent」部分重疊，需聚焦即時演出；即時準確度",
+      "scale": "個人＋場館合作",
+      "stack": "即時 ASR、音訊事件分類、LLM 翻譯、手機網頁顯示",
+      "time": "6 週"
+    }
+  ],
+  "summary": "Agent 正從聊天介面走向「代你操作網頁與工具」的 agentic web；遊戲引擎與平台（Roblox、Unity、Playgama）把 agent 直接接進開發與營運流程。對聲音創作者而言，機會在於把 agent 當成可被觀看的表演者，以及替小型團隊處理重複的音訊與發行工作。",
+  "trends": [
+    {
+      "note": "MIT Technology Review 指出代理式瀏覽與網站操作已進入日常，網頁設計開始需要同時服務人類與 agent。",
+      "title": "Agentic web 成形",
+      "url": "https://technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here"
+    },
+    {
+      "note": "Playgama 讓 agent 自行分析與更新網頁遊戲；Roblox 與 Unity 也推出代理式創作工具。",
+      "title": "遊戲平台內建 agent",
+      "url": "https://gamesbeat.com/playgama-launches-a-suite-of-tools-that-lets-ai-agents-analyze-refine-and-update-games-on-their-own/"
+    },
+    {
+      "note": "Roblox 推出 agentic AI 工具，主打讓創作者更快搭出可玩的遊戲。",
+      "title": "Roblox agentic 工具加速開發",
+      "url": "https://www.pocketgamer.biz/roblox-launches-agentic-ai-tools-to-speed-up-game-development-workflows/"
+    },
+    {
+      "note": "Soundverse 等平台一季內推出多款工具與模型，產品競爭從生成轉向工作流程整合。",
+      "title": "AI 音樂平台快速迭代",
+      "url": "https://www.soundverse.ai/blog/article/soundverse-fall-2026-launches"
+    },
+    {
+      "note": "Adobe 主張 agent 接手執行，人轉為導演與策展，與音樂製作人角色轉變相呼應。",
+      "title": "Adobe：創意 agent 與創意總監角色",
+      "url": "https://blog.adobe.com/en/publish/2026/04/15/the-age-of-creative-agents-rise-creative-director"
+    }
+  ]
+}
