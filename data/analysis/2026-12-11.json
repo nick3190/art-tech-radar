@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "summary": "Agent 正從「單一生成」轉向「多步工作流」：影像端有 Runway Agent、Krea Bots，遊戲端 Roblox、Unity 與 Ramen Aura 都把規劃、建置、測試交給 agent。音樂端則開始討論 agent 作為串流與授權的新「使用者」，版權訴訟與台灣 AI 基本法的風險分級，讓「可追溯授權」成為產品賣點。",
+  "trends": [
+    {
+      "title": "影像創作走向多鏡頭 agent 工作流",
+      "note": "Runway Agent、Krea Bots 等在 11 月推出，主打多鏡頭、多步驟自動化，創作者角色轉向導演與審核。",
+      "url": "https://aiagentstore.ai/ai-agent-news/topic/creative-industries/2026-11-24/detailed"
+    },
+    {
+      "title": "Agent 成為音樂服務的新消費者",
+      "note": "Tuned Global 預測 2027 年 agent 會在遊戲與健身情境中直接調用音樂，授權訓練資料市場與 AI 標示制度會成形。",
+      "url": "https://itbrief.com.au/story/ai-music-predictions-2027-agentic-ai-licensed-data-and-intelligent-experiences-set-to-drive-next-wave-of-innovation"
+    },
+    {
+      "title": "遊戲引擎內建 agent 規劃、建置與測試",
+      "note": "Roblox、Unity 與 Ramen Aura 1.0 等都推 agentic 開發工具，小團隊原型速度大增，音效與配樂成為差異化重點。",
+      "url": "https://gamesbeat.com/ramen-launches-aura-1-0-to-push-agentic-ai-in-game-development/"
+    },
+    {
+      "title": "歌詞與訓練資料的版權壓力升高",
+      "note": "音樂出版商 12 月對 Anthropic 提出擴充後的修正起訴，焦點在歌詞輸出與資料來源，工具開發者需留意輸出過濾與資料授權。",
+      "url": "https://www.aimusicpreneur.com/ai-music-news/concord-anthropic-third-amended-complaint-amodei-libgen-torrenting-december-2026/"
+    },
+    {
+      "title": "台灣 AI 基本法進入落地期",
+      "note": "風險分級框架已公布，各部會兩年內修法；文化科技案若涉及個資與生成內容，應提早規劃透明標示。",
+      "url": "https://www.cw.com.tw/ai/article/5144063"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Agent 合唱團：會互相聆聽的即興樂團",
+      "pitch": "4–6 個 agent 各控制一組合成器聲部，透過麥克風聽彼此與觀眾聲音決定下一步，形成不重複的現場即興演出。",
+      "difficulty": 4,
+      "scale": "展演作品（1–3 人）",
+      "time": "3–4 個月",
+      "fit": "聲音藝術節、C-LAB、CTM／MUTEK 類徵件",
+      "stack": "Max/MSP 或 SuperCollider、Python、本地 LLM、OSC",
+      "mvp": "3 個 agent 各控一個 Eurorack／軟體合成聲部，20 分鐘現場循環",
+      "expansion": "開放觀眾以手機加入成為第 N 個聲部；巡演版本",
+      "monetization": "展演費、委託創作、駐村",
+      "risk": "即時延遲、展場網路不穩；需離線備援"
+    },
+    {
+      "name": "授權清楚的遊戲配樂 Stem 庫 + agent 選曲 API",
+      "pitch": "以自己的原創 stem 建立遊戲音樂庫，提供 agent 可呼叫的 API，依遊戲狀態即時組合配樂，授權條款清楚可追溯。",
+      "difficulty": 3,
+      "scale": "個人工具（1–2 人）",
+      "time": "2–3 個月",
+      "fit": "遊戲音樂、獨立開發者市場、itch.io",
+      "stack": "Web Audio、FastAPI、Unity／Godot 外掛、Stripe",
+      "mvp": "30 組 stem、Godot 外掛、依『戰鬥／探索／休息』切換",
+      "expansion": "開放其他作曲家上架分潤；Unreal 外掛",
+      "monetization": "月費訂閱、一次性授權、客製配樂",
+      "risk": "市場已有競品；需持續產出內容"
+    },
+    {
+      "name": "徵件截止助理 Agent（創作者版）",
+      "pitch": "讀取雷達資料庫與作品集，自動篩出適合的徵件、產生申請文案草稿與截止提醒，向創作者收月費。",
+      "difficulty": 2,
+      "scale": "SaaS 小工具（1 人）",
+      "time": "1–2 個月",
+      "fit": "本雷達專案的延伸、台灣創作者社群",
+      "stack": "Next.js、Vercel、Claude API、Google Calendar",
+      "mvp": "輸入作品集網址，回傳 5 個推薦徵件與日曆檔",
+      "expansion": "多語文案、團體方案、學校合作",
+      "monetization": "月費、學校／機構授權",
+      "risk": "資料準確度；需人工複核截止日"
+    },
+    {
+      "name": "可聽的網頁：Agent 生成聲景的 WebGPU 互動站",
+      "pitch": "瀏覽者的捲動與滑鼠軌跡由 agent 轉譯為即時聲景與 WebGPU 視覺，每次造訪都是一首不同作品。",
+      "difficulty": 3,
+      "scale": "網頁作品（1 人）",
+      "time": "1–2 個月",
+      "fit": "Awwwards／FWA、網路藝術徵件",
+      "stack": "WebGPU、Tone.js、小型本地模型或規則式 agent",
+      "mvp": "單頁、3 種聲景模式、行動裝置支援",
+      "expansion": "作品集網站模板販售、品牌委託",
+      "monetization": "品牌互動網站委託、模板銷售",
+      "risk": "瀏覽器相容與效能；音訊需使用者點擊才能啟動"
+    },
+    {
+      "name": "在地聲音檔案 Agent 導覽（合規版）",
+      "pitch": "以授權取得的台灣田野錄音建立檔案庫，由 agent 依遊客位置與問題組合導覽，並內建 AI 生成內容標示，符合 AI 基本法方向。",
+      "difficulty": 4,
+      "scale": "文化科技案（2–4 人）",
+      "time": "4–6 個月",
+      "fit": "文化部／地方政府文化科技補助、博物館",
+      "stack": "RAG、地理定位、行動網頁、授權資料庫",
+      "mvp": "一條街區路線、20 段錄音、語音問答",
+      "expansion": "多城市、雙語、離線版",
+      "monetization": "政府標案、館方授權",
+      "risk": "錄音授權與個資；標案週期長"
+    }
+  ]
+}

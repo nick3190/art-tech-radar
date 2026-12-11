@@ -2092,5 +2092,335 @@
     ],
     "title": "Visual Studies Workshop Project Space 駐村 2027",
     "url": "https://on-the-move.org/index%2ephp/news/visual-studies-workshop-project-space-residency-2027-usa"
+  },
+  {
+    "id": "oc-hackfort-2027",
+    "category": "opencall",
+    "fields": [
+      "web",
+      "music",
+      "ai"
+    ],
+    "title": "Hackfort 2027 講者／互動攤位徵件",
+    "org": "Treefort Music Fest",
+    "place": "美國 Boise",
+    "summary": "Treefort 音樂節的科技創意單元，徵求科技、設計與創意講題、座談、閃電講與互動攤位；音樂人另有表演報名表單。",
+    "url": "https://treefort.submittable.com/submit/a75dab4c-0574-43b1-b43c-fc847c519d33/hackfort-submissions-2027",
+    "source": "Submittable",
+    "tags": [
+      "音樂節",
+      "講者徵件",
+      "互動"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2027-04-01",
+    "end": "2027-04-03",
+    "deadline": "2027-01-30"
+  },
+  {
+    "id": "ex-verena-paravel-exuviae-mumok",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "sound",
+      "newmedia"
+    ],
+    "title": "Verena Paravel：Exuviae",
+    "org": "mumok 維也納現代藝術博物館",
+    "place": "奧地利 維也納",
+    "summary": "法國藝術家暨影像創作者 Paravel 首次大型個展，以新片《Strata》與研究「聽不見的聲音」的 Cosmofonia 計畫為核心。",
+    "url": "https://www.mumok.at/en/exhibitions/verena-paravel",
+    "source": "mumok",
+    "tags": [
+      "聲音研究",
+      "影像",
+      "個展"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2026-12-05",
+    "end": "2027-05-30"
+  },
+  {
+    "id": "oc-gamesgg-indie-fest-2027",
+    "category": "opencall",
+    "fields": [
+      "game"
+    ],
+    "title": "GAMES.GG Indie Fest 2027 徵件",
+    "org": "GAMES.GG",
+    "place": "線上",
+    "summary": "線上獨立遊戲展示活動，2027 年 2 月下旬舉行；由平台自家舉辦，報名前請確認條款。",
+    "url": "https://games.gg/news/indie-game-showcase-submissions-2027/",
+    "source": "GAMES.GG",
+    "tags": [
+      "獨立遊戲",
+      "線上展",
+      "showcase"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2027-02-22",
+    "end": "2027-03-01",
+    "deadline": "2027-01-10"
+  },
+  {
+    "id": "oc-gamesgg-indie-growth-program",
+    "category": "opencall",
+    "fields": [
+      "game"
+    ],
+    "title": "GAMES.GG Indie Growth Program",
+    "org": "GAMES.GG",
+    "place": "線上",
+    "summary": "平台推出的獨立遊戲成長扶植計畫，年底截止；屬平台自營推廣方案，申請前留意權利條件。",
+    "url": "https://games.gg/news/indie-game-showcase-submissions-2027/",
+    "source": "GAMES.GG",
+    "tags": [
+      "獨立遊戲",
+      "扶植計畫"
+    ],
+    "added": "2026-12-11",
+    "status": "verify",
+    "deadline": "2026-12-31"
+  },
+  {
+    "id": "ex-sonar-2027",
+    "category": "exhibition",
+    "fields": [
+      "music",
+      "electronic",
+      "ai"
+    ],
+    "title": "Sónar 2027",
+    "org": "Sónar",
+    "place": "西班牙 巴塞隆納",
+    "summary": "2027 年回歸日夜雙場形式，By Night 移至 Fira Gran Via；首波公布 30 組，包括 Peggy Gou、Carl Cox、Bonobo、Cornelius。",
+    "url": "https://ra.co/news/86333",
+    "source": "Resident Advisor",
+    "tags": [
+      "電子音樂節",
+      "Sónar+D",
+      "陣容"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2027-06-17",
+    "end": "2027-06-19"
+  },
+  {
+    "id": "ex-tallinn-music-week-2027",
+    "category": "exhibition",
+    "fields": [
+      "music",
+      "electronic"
+    ],
+    "title": "Tallinn Music Week 2027",
+    "org": "Tallinn Music Week",
+    "place": "愛沙尼亞 塔林",
+    "summary": "北歐／波羅的海重要音樂展會與城市音樂節，演出報名已截止，約 175–180 組演出名單預計 1 月公布，論壇可考慮參加。",
+    "url": "https://tmw.ee/artist-applications",
+    "source": "TMW",
+    "tags": [
+      "showcase",
+      "音樂產業",
+      "論壇"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2027-04-08",
+    "end": "2027-04-11"
+  },
+  {
+    "id": "job-larian-sound-designer-guildford",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "Sound Designer（12 個月約）",
+    "org": "Larian Studios",
+    "place": "英國 Guildford（駐點）",
+    "summary": "為 AAA 角色扮演遊戲招募 12 個月約聘音效設計師，要求熟悉 Wwise 與完整遊戲音訊流程。",
+    "url": "https://jobs.lever.co/larian/7782f9e7-6524-45b4-8ac7-aa999038c274",
+    "source": "Lever",
+    "tags": [
+      "遊戲音效",
+      "Wwise",
+      "RPG"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
+  },
+  {
+    "id": "job-ioi-technical-sound-designer",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "Technical Sound Designer",
+    "org": "IO Interactive",
+    "place": "瑞典 Malmö（混合）",
+    "summary": "為全新奇幻 RPG IP 招募技術音效設計師，需 3 年以上遊戲音訊經驗、Wwise 與腳本能力（如 Unreal Blueprints、Pure Data）。",
+    "url": "https://apply.ioi.dk/jobs/6945727-technical-sound-designer",
+    "source": "IOI Careers",
+    "tags": [
+      "技術音效",
+      "Wwise",
+      "Pure Data"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
+  },
+  {
+    "id": "job-media-molecule-sound-designer",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "Sound Designer（12 個月約）",
+    "org": "PlayStation／Media Molecule",
+    "place": "英國（混合）",
+    "summary": "Media Molecule 音訊團隊招募一年約音效設計師，負責特定產品區塊的聲音製作與 Wwise 實作，需附 1 分 30 秒內作品集。",
+    "url": "https://careers.playstation.com/sound-designer-12-month-contract/job/5722525004",
+    "source": "PlayStation Careers",
+    "tags": [
+      "遊戲音效",
+      "Wwise",
+      "約聘"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
+  },
+  {
+    "id": "in-concord-anthropic-third-amended-complaint",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "title": "音樂出版商對 Anthropic 提出第三次修正起訴",
+    "org": "AI Music News",
+    "place": "美國",
+    "summary": "Concord、UMPG、ABKCO 於 12/4 提出 113 頁修正起訴狀，聚焦歌詞輸出與訓練資料來源；先前法院於 11 月駁回部分直接侵權主張。",
+    "url": "https://www.aimusicpreneur.com/ai-music-news/concord-anthropic-third-amended-complaint-amodei-libgen-torrenting-december-2026/",
+    "source": "aimusicpreneur",
+    "tags": [
+      "版權",
+      "訴訟",
+      "歌詞"
+    ],
+    "added": "2026-12-11",
+    "status": "verify",
+    "start": "2026-12-04"
+  },
+  {
+    "id": "in-taiwan-ai-basic-act-industry",
+    "category": "industry",
+    "fields": [
+      "ai"
+    ],
+    "title": "《人工智慧基本法》上路後的產業解讀",
+    "org": "天下雜誌 AI天下",
+    "place": "台灣",
+    "summary": "整理 AI 基本法的風險分級框架、七大原則與各部會兩年內修法期限，並附法規全文，適合評估創作工具與文化科技案的合規方向。",
+    "url": "https://www.cw.com.tw/ai/article/5144063",
+    "source": "AI天下",
+    "tags": [
+      "AI政策",
+      "台灣",
+      "合規"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2026-11-30"
+  },
+  {
+    "id": "in-ai-music-dec-2026-roundup",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "title": "2026 年 12 月 AI 音樂新創動態整理",
+    "org": "Mean CEO Blog",
+    "place": "國際",
+    "summary": "彙整 AI 音樂現況：Deezer／Ipsos 調查顯示多數聽眾無法分辨 AI 歌曲、歐盟 AI 法透明義務已上路、Suno 與唱片公司和解後的市場走向。",
+    "url": "https://blog.mean.ceo/ai-music-news-december-2026/",
+    "source": "Mean CEO",
+    "tags": [
+      "AI音樂",
+      "市場",
+      "透明標示"
+    ],
+    "added": "2026-12-11",
+    "status": "open",
+    "start": "2026-12-07"
+  },
+  {
+    "id": "oc-ctm-in-listening-2027",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "experimental"
+    ],
+    "title": "CTM 2027 In Listening 開放徵件",
+    "org": "CTM Festival",
+    "place": "德國 柏林",
+    "summary": "CTM 2027 的聆聽相關開放徵件，詳細資格與截止日請以官網為準。",
+    "url": "https://www.ctm-festival.de/festival-2027/open-calls/in-listening-2027",
+    "source": "CTM Festival",
+    "tags": [
+      "聆聽",
+      "實驗音樂",
+      "柏林"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
+  },
+  {
+    "id": "oc-i-light-singapore-2027",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "title": "i Light Singapore 2027 國際徵件",
+    "org": "i Light Singapore",
+    "place": "新加坡",
+    "summary": "新加坡燈光藝術節 2027 國際徵件，適合光影與互動裝置提案；截止日需到官網確認。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/i-light-singapore-2027-international-open-call",
+    "source": "ArtRabbit",
+    "tags": [
+      "燈光藝術",
+      "公共裝置",
+      "東南亞"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
+  },
+  {
+    "id": "oc-acc-next-2027",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "ACC NEXT 亞洲新銳藝術家國際計畫 2027",
+    "org": "國立亞洲文化殿堂 ACC",
+    "place": "韓國 光州",
+    "summary": "韓國 ACC 針對亞洲新銳藝術家的 2027 國際計畫，詳情與截止日請見 on-the-move 公告。",
+    "url": "https://on-the-move.org/index%2ephp/news/national-asian-culture-center-acc-next-emerging-asian-artists-international-2027-south-korea",
+    "source": "on-the-move",
+    "tags": [
+      "亞洲",
+      "新銳",
+      "韓國"
+    ],
+    "added": "2026-12-11",
+    "status": "verify"
   }
 ]
