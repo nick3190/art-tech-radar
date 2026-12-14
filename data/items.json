@@ -2422,5 +2422,185 @@
     ],
     "added": "2026-12-11",
     "status": "verify"
+  },
+  {
+    "id": "ex-julianknxx-space-un-tokyo",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "sound",
+      "newmedia"
+    ],
+    "title": "Julianknxx〈How Much Light Must I Consume?〉",
+    "org": "Space Un（策展：Ekow Eshun）",
+    "place": "日本東京・青山",
+    "start": "2026-11-05",
+    "end": "2027-01-24",
+    "summary": "Julianknxx 在日首個個展，以影像、雕塑與聲音裝置構成，週一、二休館，免費入場。",
+    "url": "https://www.tokyoweekender.com/art_and_culture/best-art-exhibitions-in-tokyo-december-2026/",
+    "source": "Tokyo Weekender",
+    "tags": [
+      "聲音裝置",
+      "錄像",
+      "東京"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-mariko-mori-all-that-shines-mam",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "森萬里子〈All That Shines〉",
+    "org": "森美術館",
+    "place": "日本東京・六本木",
+    "start": "2026-10-31",
+    "end": "2027-03-28",
+    "summary": "回顧森萬里子三十年創作、展出逾 40 件作品，是觀察科技與靈性美學交會的大型個展。",
+    "url": "https://www.tokyoweekender.com/art_and_culture/best-art-exhibitions-in-tokyo-december-2026/",
+    "source": "Tokyo Weekender",
+    "tags": [
+      "回顧展",
+      "東京",
+      "森美術館"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-fujiko-nakaya-pola-monet",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "〈The New Vision：莫內與當代之眼〉（含中谷芙二子霧雕塑）",
+    "org": "POLA 美術館",
+    "place": "日本箱根",
+    "start": "2026-06-17",
+    "end": "2027-04-07",
+    "summary": "莫內與 18 位當代藝術家對話的聯展，含中谷芙二子 2026 年新作霧雕塑，可看環境媒材的光與氣象表現。",
+    "url": "https://www.tokyoweekender.com/art_and_culture/best-art-exhibitions-in-tokyo-december-2026/",
+    "source": "Tokyo Weekender",
+    "tags": [
+      "霧雕塑",
+      "環境藝術",
+      "箱根"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-es-devlin-futura-seoul",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia",
+      "sound"
+    ],
+    "title": "Es Devlin〈3rd Poem: Come Home Again〉",
+    "org": "Futura Seoul",
+    "place": "韓國首爾・北村",
+    "end": "2027-01-17",
+    "summary": "舞台與裝置設計師 Es Devlin 在首爾的展覽，以光、空間與聲音打造沉浸式場景。",
+    "url": "https://www.koreajoongangdaily.com/lifestyle/five-seoul-exhibitions-where-art-asks-visitors-to-look-beyond-the-screen-and-linger/12997951",
+    "source": "Korea JoongAng Daily",
+    "tags": [
+      "沉浸式",
+      "舞台設計",
+      "首爾"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-jenny-holzer-blank-kukje",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "Jenny Holzer〈Blank〉",
+    "org": "國際畫廊 Kukje Gallery",
+    "place": "韓國首爾・三清洞",
+    "end": "2027-01-31",
+    "summary": "Jenny Holzer 個展，展出 19 件作品，免費參觀；文字與 LED 媒介的代表性藝術家。",
+    "url": "https://www.koreajoongangdaily.com/lifestyle/five-seoul-exhibitions-where-art-asks-visitors-to-look-beyond-the-screen-and-linger/12997951",
+    "source": "Korea JoongAng Daily",
+    "tags": [
+      "文字藝術",
+      "LED",
+      "首爾"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-do-ho-suh-mmca-seoul",
+    "category": "exhibition",
+    "fields": [
+      "art"
+    ],
+    "title": "徐道濩 Do Ho Suh 個展",
+    "org": "韓國國立現代美術館 MMCA 首爾館",
+    "place": "韓國首爾",
+    "end": "2027-02-09",
+    "summary": "徐道濩大型個展；另一件〈Apartment A, Corridor and Staircase…〉於 12/18–2027/3/28 在 Seoul Box 展出。",
+    "url": "https://www.koreajoongangdaily.com/lifestyle/five-seoul-exhibitions-where-art-asks-visitors-to-look-beyond-the-screen-and-linger/12997951",
+    "source": "Korea JoongAng Daily",
+    "tags": [
+      "空間裝置",
+      "MMCA",
+      "首爾"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-koo-jeong-a-ousssmos-leeum",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "具正娥〈Ousssmos〉",
+    "org": "Leeum 三星美術館",
+    "place": "韓國首爾・龍山",
+    "end": "2026-12-27",
+    "summary": "具正娥約 35 件作品的大型展，即將閉展，在首爾者把握最後兩週。",
+    "url": "https://www.koreajoongangdaily.com/lifestyle/five-seoul-exhibitions-where-art-asks-visitors-to-look-beyond-the-screen-and-linger/12997951",
+    "source": "Korea JoongAng Daily",
+    "tags": [
+      "即將閉展",
+      "Leeum",
+      "首爾"
+    ],
+    "added": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "ex-mana-ilmin-museum",
+    "category": "exhibition",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "〈Mana〉聯展",
+    "org": "一民美術館 Ilmin Museum of Art",
+    "place": "韓國首爾・光化門",
+    "end": "2027-01-24",
+    "summary": "李亨求、鄭今亨等六位韓國藝術家聯展，涉及身體、機械與物件感知。",
+    "url": "https://www.koreajoongangdaily.com/lifestyle/five-seoul-exhibitions-where-art-asks-visitors-to-look-beyond-the-screen-and-linger/12997951",
+    "source": "Korea JoongAng Daily",
+    "tags": [
+      "聯展",
+      "首爾",
+      "身體與機械"
+    ],
+    "status": "verify",
+    "added": "2026-12-14"
   }
 ]

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "summary": "Agent 正從通用助理走向「接上創作軟體」：TouchDesigner、Unity、Roblox 都出現能直接建構、檢查、除錯專案的 agent 介面（MCP）。同時 AI 音樂進入影像化與訴訟密集期，Suno 推出 Visuals 卻面臨多起新訴，授權與可追溯性成為收費工具的關鍵賣點。對聲音創作者而言，最實際的切入點是「agent 操作既有工具鏈」而非自訓模型。",
+  "trends": [
+    {
+      "title": "TouchDesigner 官方 TDMCP beta 與社群 MCP 橋接",
+      "note": "Derivative 推出 MCP server beta，社群也有 TD Atlas 等連接器，agent 可直接建、查、除錯 TD 網路，現場視聽工作流可被自動化。",
+      "url": "https://derivative.ca/community-post/derivative-tdmcp-mcp-server-touchdesigner-beta/75406"
+    },
+    {
+      "title": "遊戲開發的 agentic 工具潮",
+      "note": "Roblox、Unity、Ramen Aura 1.0、Playgama 等相繼推出能自主分析、修改遊戲的 agent，獨立團隊的原型週期被壓縮。",
+      "url": "https://www.pocketgamer.biz/roblox-launches-agentic-ai-tools-to-speed-up-game-development-workflows/"
+    },
+    {
+      "title": "Suno 跨入 AI 影像、版權訴訟升溫",
+      "note": "Suno 11/17 推出 Visuals（基於 MiniMax H3），同期面臨 UMG/Sony 針對 v6 的新訴與 Elvis Presley Enterprises 等案；商用 AI 音樂的授權來源越來越被檢視。",
+      "url": "https://www.musicbusinessworldwide.com/5-things-to-know-about-sunos-move-into-ai-video-the-distrokid-documents-and-the-fight-over-v6/"
+    },
+    {
+      "title": "企業端 agent 走向多 agent 協作與治理",
+      "note": "Google Cloud 與 Salesforce 的年度報告都強調多 agent 編排、權限與監管，創意工作室也會被要求說清楚 agent 做了什麼。",
+      "url": "https://blog.google/products/google-cloud/ai-business-trends-report-2026/"
+    },
+    {
+      "title": "台灣文化現場對 AI 的回應",
+      "note": "台灣文博會「第零位元」在空總以「AI 無法取代的第一個念頭」為題，顯示公部門與策展端開始把人機分工當作敘事主軸。",
+      "url": "https://udn.com/news/story/7314/9614608"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TD 現場副駕：口語指揮的視聽演出 Agent",
+      "pitch": "演出者用口語或 MIDI 手勢下指令，agent 透過 TDMCP 即時改寫 TouchDesigner 網路，讓「agent 改 patch」本身成為演出的可見內容。",
+      "difficulty": 4,
+      "scale": "1–2 人",
+      "time": "8–10 週",
+      "fit": "高：結合聲音、現場與新媒體，適合 C-LAB 聲響實驗室或 Lacking Sound 類場域",
+      "stack": "TouchDesigner + TDMCP、Claude/本地 LLM、Whisper、Ableton Link",
+      "mvp": "10 個預定義指令類型（換場、改粒子、改濾波）＋投影顯示 agent 的操作日誌",
+      "expansion": "多 agent 分工（燈光、影像、聲音），觀眾投票介入",
+      "monetization": "演出委託、工作坊、出售 TD 模組",
+      "risk": "現場延遲與指令誤判；需保留手動接管"
+    },
+    {
+      "name": "授權來源檢查器：AI 音樂上架前的出處報告",
+      "pitch": "上傳曲目與工作檔，agent 比對使用的模型、樣本與 stem 授權條款，產出一頁可交給發行商或客戶的出處與風險報告。",
+      "difficulty": 3,
+      "scale": "1–3 人",
+      "time": "6–8 週",
+      "fit": "中高：懂音樂製作流程與版權實務即可，市場正被訴訟推著要求透明",
+      "stack": "Next.js、Python、音訊指紋（Chromaprint）、LLM 讀取授權條款",
+      "mvp": "支援 5 個主流 AI 音樂服務條款＋Splice 類樣本庫，輸出 PDF 報告",
+      "expansion": "對接 DistroKid 等發行流程、團隊方案",
+      "monetization": "按次 NT$150–300 或月費訂閱給製作人與配樂工作室",
+      "risk": "條款變動快、法律責任邊界需清楚聲明不構成法律意見"
+    },
+    {
+      "name": "會聽聲音的關卡：Agent 驅動的節奏 Roguelite 原型",
+      "pitch": "遊戲中的關卡生成 agent 根據玩家輸入的節奏與即興演奏即時重排地圖與敵人，音樂與關卡互相『對話』。",
+      "difficulty": 4,
+      "scale": "2–3 人",
+      "time": "3 個月原型",
+      "fit": "高：發揮作曲與音效專長，可投 itch.io 與台北電玩展獨立遊戲獎",
+      "stack": "Godot 或 Unity、FMOD/Wwise、輕量 LLM 或規則式 agent",
+      "mvp": "單一場景、3 種節奏模式對應地形變化，可在網頁試玩",
+      "expansion": "Steam 搶先體驗、玩家自製節奏關卡分享",
+      "monetization": "遊戲販售、原聲帶、Bandcamp",
+      "risk": "agent 延遲影響手感；先用規則式生成再逐步加入 LLM"
+    },
+    {
+      "name": "網頁共作畫布：多人即時合成器與 Agent 樂手",
+      "pitch": "WebGPU 視覺＋Web Audio 合成的瀏覽器空間，訪客各自控制一個聲部，一個 agent 樂手負責和聲與結構轉場。",
+      "difficulty": 3,
+      "scale": "1–2 人",
+      "time": "6 週",
+      "fit": "高：creative coding 作品集與 Awwwards 類曝光的好題材",
+      "stack": "Three.js/WebGPU、Tone.js、WebSocket（PartyKit）、LLM 作為結構規劃",
+      "mvp": "4 人同房、2 種音色、agent 每 32 小節提出轉調或段落變化",
+      "expansion": "線上展演活動、品牌委託客製化版本",
+      "monetization": "品牌活動委託、展演門票、授權給場館",
+      "risk": "多人同步與瀏覽器相容性；agent 決策需可預測"
+    },
+    {
+      "name": "Agent 策展人：展覽聲景的生成式導聆裝置",
+      "pitch": "裝置內的 agent 依現場人數、時間與作品位置，即時編排導聆語音與環境聲，探討『誰在替我們決定聽什麼』。",
+      "difficulty": 3,
+      "scale": "1–2 人",
+      "time": "8 週",
+      "fit": "中高：適合投稿國內外新媒體藝術徵件與文化部科技藝術補助",
+      "stack": "Raspberry Pi/Jetson、感測器、TTS、Max/MSP 或 SuperCollider",
+      "mvp": "單一展間、3 支喇叭、5 種情境腳本",
+      "expansion": "多展間版本、與美術館導覽系統合作",
+      "monetization": "展覽委託、場館授權",
+      "risk": "隱私（人數偵測不存影像）、語音品質"
+    }
+  ]
+}
