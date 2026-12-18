@@ -2602,5 +2602,247 @@
     ],
     "status": "verify",
     "added": "2026-12-14"
+  },
+  {
+    "id": "oc-jam-on-the-marsh-2027",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "music",
+      "sound"
+    ],
+    "title": "JAM on the Marsh 2027 藝術節公開徵件",
+    "org": "John Armitage Memorial Trust (JAM)",
+    "place": "英國 Romney Marsh",
+    "deadline": "2027-01-04",
+    "summary": "2027 年 7 月藝術節徵求在地公共空間的展演提案，主辦會媒合場地；限英國居住、18 歲以上藝術家，免報名費。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/jam-on-the-marsh-festival-open-call-2027",
+    "source": "ArtRabbit",
+    "tags": [
+      "藝術節",
+      "公共空間",
+      "英國"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "oc-rebecca-collins-sound-art-call-2027",
+    "category": "opencall",
+    "fields": [
+      "sound",
+      "experimental"
+    ],
+    "title": "第三屆 Rebecca Collins 聲音藝術工作坊作品徵集",
+    "org": "III 'Rebecca Collins' Sound Art Workshop（CSIC）",
+    "place": "西班牙 馬德里（Matadero Cineteca）",
+    "deadline": "2027-01-15",
+    "summary": "徵求 7 分鐘內的固定媒材立體聲作品，每人最多三件，入選作品於馬德里聆聽場次播放；免費、以 email 投稿，1/22 通知。",
+    "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+    "source": "IFT-UAM-CSIC",
+    "tags": [
+      "固定媒材",
+      "聆聽會",
+      "免報名費"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "oc-grid-next-2027",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "grid next: 2027 新銳藝術家展",
+    "org": "biscuit gallery × THEO",
+    "place": "日本 東京／韓國 首爾",
+    "deadline": "2027-01-31",
+    "summary": "約選 10 位 40 歲左右以下藝術家於東京展出，錄取者可獲輕井澤最長兩週全額駐村與首爾 THEO 展出機會；錄像等可室內展示形式皆可。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/grid-next-2027-emerging-artists-showcase",
+    "source": "ArtRabbit",
+    "tags": [
+      "新銳",
+      "東京",
+      "駐村獎勵"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "job-riot-sound-designer-guangzhou",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "Riot Games 音效設計師（未發表 R&D 產品，約聘）",
+    "org": "Riot Games（經 FESCO Adecco）",
+    "place": "中國 廣州",
+    "summary": "為未公開的研發中遊戲製作音效並以 Wwise／FMOD 實作互動音訊，與企劃、美術、工程協作；為派遣約聘職。",
+    "url": "https://www.riotgames.com/en/j/8187444",
+    "source": "Riot Games Careers",
+    "tags": [
+      "Wwise",
+      "FMOD",
+      "約聘"
+    ],
+    "status": "verify",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "ex-electric-forest-2027",
+    "category": "exhibition",
+    "fields": [
+      "electronic",
+      "music"
+    ],
+    "title": "Electric Forest 2027",
+    "org": "Electric Forest",
+    "place": "美國 密西根 Rothbury",
+    "start": "2027-06-24",
+    "end": "2027-06-27",
+    "summary": "首波陣容包含 Ellie Goulding、Subtronics、Kaskade、Pretty Lights、Martin Garrix 等，後續還會加碼。",
+    "url": "https://edmidentity.com/2026/12/07/electric-2027-lineup-initial/",
+    "source": "EDM Identity",
+    "tags": [
+      "電子音樂節",
+      "陣容公布",
+      "美國"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "ex-edc-mexico-2027",
+    "category": "exhibition",
+    "fields": [
+      "electronic",
+      "music"
+    ],
+    "title": "EDC Mexico 2027",
+    "org": "Insomniac",
+    "place": "墨西哥 墨西哥城 Autódromo Hermanos Rodríguez",
+    "start": "2027-02-19",
+    "end": "2027-02-21",
+    "summary": "第 13 屆公布超過 130 組完整陣容，包括 Fatboy Slim、Sasha & Digweed、KETTAMA 等。",
+    "url": "https://djmag.com/news/edc-mexico-2027-full-line-announced",
+    "source": "DJ Mag",
+    "tags": [
+      "電子音樂節",
+      "拉丁美洲",
+      "陣容"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "ex-wildlands-2026-27",
+    "category": "exhibition",
+    "fields": [
+      "electronic",
+      "music"
+    ],
+    "title": "Wildlands 跨年音樂節 2026/27",
+    "org": "Wildlands",
+    "place": "澳洲 布里斯本／伯斯",
+    "start": "2026-12-31",
+    "end": "2027-01-02",
+    "summary": "John Summit、Skepta、KI/KI、Overmono、Nia Archives 等演出，12/31 布里斯本、1/2 伯斯兩站。",
+    "url": "https://concreteplayground.com/brisbane/arts-entertainment/wildlands-festival-lineup-announcement",
+    "source": "Concrete Playground",
+    "tags": [
+      "跨年",
+      "電子音樂節",
+      "澳洲"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "ex-boso-triennale-2027",
+    "category": "exhibition",
+    "fields": [
+      "art"
+    ],
+    "title": "房總三年展 Boso Triennale 2027",
+    "org": "Boso Triennale 執行委員會",
+    "place": "日本 千葉 市原・木更津・大多喜",
+    "start": "2027-03-06",
+    "end": "2027-05-30",
+    "summary": "千葉縣三地串聯的地域型藝術祭，含公開徵選、指定場地與駐村作品（週二、三休）。",
+    "url": "https://www.e-flux.com/announcements/6785467/open-call-for-proposals-to-2027-edition",
+    "source": "e-flux",
+    "tags": [
+      "三年展",
+      "地域藝術祭",
+      "日本"
+    ],
+    "status": "verify",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "in-udio-sony-prompt-logs-dec18",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "title": "RIAA 訴 Udio：提示詞與生成紀錄樣本 12/18 到期交付",
+    "org": "AI Musicpreneur",
+    "place": "美國",
+    "summary": "Udio 須在 12/18 前向 Sony 提交使用者提示詞與輸出紀錄樣本，期限已兩度延後；藝術家集體訴訟中 Udio 部分也改由新法官審理。",
+    "url": "https://www.aimusicpreneur.com/knowledge-base/legal/riaa-udio-copyright-case/",
+    "source": "AI Music Briefing #31",
+    "tags": [
+      "AI版權",
+      "訴訟",
+      "Udio"
+    ],
+    "status": "verify",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "in-bands-com-human-only-platform",
+    "category": "industry",
+    "fields": [
+      "music",
+      "ai"
+    ],
+    "title": "Sumerian Records 創辦人推「只收人類音樂」平台 bands.com",
+    "org": "AI Musicpreneur",
+    "place": "美國",
+    "summary": "Ash Avildsen 宣布 bands.com 將於 2027-03-16 上線，主打排除 AI 生成音樂的發行與社群平台。",
+    "url": "https://www.aimusicpreneur.com/ai-music-news/ash-avildsen-sumerian-bands-com-human-only-platform-march-2027/",
+    "source": "AI Music Briefing #31",
+    "tags": [
+      "人類創作",
+      "平台",
+      "AI政策"
+    ],
+    "status": "verify",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "in-meomuru-ai-song-inkigayo",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "music"
+    ],
+    "title": "Suno 製作的歌曲登上 SBS《人氣歌謠》冠軍，韓國掀爭議",
+    "org": "AI Musicpreneur",
+    "place": "韓國",
+    "summary": "Meomuru 以 Suno 生成的作品靠串流拿下節目一位，引發連署反彈；KOMCA 表示正與 Suno 談訓練授權費。",
+    "url": "https://www.aimusicpreneur.com/ai-music-news/meomuru-ai-song-wins-sbs-inkigayo-backlash-petition-november-2026/",
+    "source": "AI Music Briefing #31",
+    "tags": [
+      "AI音樂",
+      "K-pop",
+      "著作權團體"
+    ],
+    "status": "open",
+    "added": "2026-12-18"
   }
 ]
