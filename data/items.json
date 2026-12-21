@@ -2844,5 +2844,188 @@
     ],
     "status": "open",
     "added": "2026-12-18"
+  },
+  {
+    "id": "oc-biennale-college-musica-2027",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "electronic",
+      "ai"
+    ],
+    "title": "Biennale College Musica 2027 徵件：New Format 跨媒體創作",
+    "org": "La Biennale di Venezia",
+    "place": "義大利威尼斯",
+    "start": "2027-03-31",
+    "end": "2027-10-16",
+    "deadline": "2027-01-17",
+    "summary": "徵 2–3 人、18 至未滿 30 歲的國際創作團隊，以 live coding、生成式／AI 表演或空間作曲發展新作，三階段駐地後於第 71 屆威尼斯音樂雙年展發表；每人 €2,000 並負擔製作費、交通與住宿。",
+    "url": "https://www.labiennale.org/en/music/2027/biennale-college-musica-2027-call",
+    "source": "La Biennale di Venezia",
+    "tags": [
+      "live coding",
+      "空間作曲",
+      "AI 表演",
+      "35歲以下"
+    ],
+    "added": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "id": "oc-alternating-currents-2027",
+    "category": "opencall",
+    "fields": [
+      "music",
+      "art"
+    ],
+    "title": "Alternating Currents 2027 藝術家徵件",
+    "org": "Alternating Currents（Quad Cities）",
+    "place": "美國 Davenport／Rock Island／Bettendorf",
+    "start": "2027-08-12",
+    "end": "2027-08-15",
+    "deadline": "2026-12-31",
+    "summary": "美國中西部四天跨領域節慶開放音樂人、視覺藝術家與其他創作者免費投件，接受巡演者；音樂團需 60 分鐘以上原創曲目，演出有酬。",
+    "url": "https://www.jotform.com/form/262784527670164",
+    "source": "Alternating Currents 投件表單",
+    "tags": [
+      "音樂節",
+      "免報名費",
+      "有酬演出"
+    ],
+    "added": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "id": "ex-esns-2027",
+    "category": "exhibition",
+    "fields": [
+      "music",
+      "electronic"
+    ],
+    "title": "ESNS 2027（Eurosonic Noorderslag）",
+    "org": "ESNS",
+    "place": "荷蘭格羅寧根",
+    "start": "2027-01-13",
+    "end": "2027-01-16",
+    "summary": "歐洲新銳音樂展演與產業大會，入選團體同時進入 European Talent Exchange 計畫，是觀察歐洲音樂節選角趨勢的重要場合。",
+    "url": "https://esns.nl/en/esns/news/open-call-for-european-artists-to-showcase-at-esns-2027/",
+    "source": "ESNS",
+    "tags": [
+      "showcase",
+      "音樂產業",
+      "歐洲"
+    ],
+    "added": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "id": "ex-her-voice-in-motion-2027",
+    "category": "exhibition",
+    "fields": [
+      "sound",
+      "experimental",
+      "electronic"
+    ],
+    "title": "HER VOICE IN MOTION：女性電子原音音樂沉浸式音樂會",
+    "org": "IAWM × SEAMUS",
+    "place": "美國維吉尼亞理工 The CUBE",
+    "start": "2027-03-26",
+    "end": "2027-03-26",
+    "summary": "於 Virginia Tech New Music + Technology Festival 期間在 The CUBE 多聲道空間演出女性與非二元電子原音作曲家作品。",
+    "url": "https://iawm.org/annual-concert-page/",
+    "source": "IAWM",
+    "tags": [
+      "沉浸式聲音",
+      "電子原音",
+      "多聲道"
+    ],
+    "added": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "id": "job-riot-interactive-music-manager-sg",
+    "category": "job",
+    "fields": [
+      "game",
+      "music"
+    ],
+    "title": "Interactive Music Design Manager",
+    "org": "Riot Games（Riot Singapore）",
+    "place": "新加坡（駐點，提供搬遷協助）",
+    "summary": "負責遊戲互動音樂的作曲與實作管理，需 5 年以上已上市遊戲配樂與 Wwise／FMOD 經驗，並能管理外包作曲家。",
+    "url": "https://www.riotgames.com/el/j/7577225",
+    "source": "Riot Games Careers",
+    "tags": [
+      "遊戲音樂",
+      "Wwise",
+      "新加坡"
+    ],
+    "added": "2026-12-21",
+    "status": "verify"
+  },
+  {
+    "id": "job-riot-vo-designer-iii-sg",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "VO Designer III（約聘）",
+    "org": "Riot Games（經 Adecco）",
+    "place": "新加坡（駐點）",
+    "summary": "遊戲配音製作與實作職缺，需 5 年以上遊戲音訊經驗與 Wwise／引擎實作能力；須已具新加坡工作權。",
+    "url": "https://www.riotgames.com/cs/j/7571794",
+    "source": "Riot Games Careers",
+    "tags": [
+      "配音設計",
+      "Wwise",
+      "約聘"
+    ],
+    "added": "2026-12-21",
+    "status": "verify"
+  },
+  {
+    "id": "job-lightspeed-japan-sound-programmer",
+    "category": "job",
+    "fields": [
+      "game",
+      "sound"
+    ],
+    "title": "Sound Programmer",
+    "org": "LightSpeed Japan Studio（Tencent）",
+    "place": "日本東京／大阪",
+    "summary": "負責遊戲音效程式與中介軟體整合，需 C++／C#、Wwise 或 ADX2 與 UE5 整合經驗，以及 AA 以上主機／PC 遊戲出貨經歷。",
+    "url": "https://outscal.com/job/sound-programmer-at-tencent-in-tokyo-japan-1",
+    "source": "Outscal",
+    "tags": [
+      "音效程式",
+      "UE5",
+      "日本"
+    ],
+    "added": "2026-12-21",
+    "status": "verify"
+  },
+  {
+    "id": "rs-ey-studio-madrid",
+    "category": "residency",
+    "fields": [
+      "art",
+      "music"
+    ],
+    "title": "Ey!Studio 自費駐村（馬德里）",
+    "org": "#Ey!Studio",
+    "place": "西班牙馬德里 Carabanchel",
+    "start": "2026-10-01",
+    "end": "2027-11-30",
+    "summary": "藝術家自營非營利空間的 1–2 個月自主駐村，開放音樂人等跨領域創作者，採全年滾動審件；屬付費駐村，每週約 €545 起。",
+    "url": "https://artres.moc.gov.tw/en/calls/content/ff8081819e916f41019efebe2249007b",
+    "source": "藝術進駐網 artres.moc.gov.tw",
+    "tags": [
+      "自費駐村",
+      "滾動申請",
+      "西班牙"
+    ],
+    "added": "2026-12-21",
+    "status": "verify"
   }
 ]

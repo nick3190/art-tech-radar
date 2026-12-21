@@ -1,103 +1,98 @@
 {
-  "date": "2026-12-18",
-  "summary": "遊戲引擎與創作平台上的 agent 已從「產生素材」走到「規劃、建構、自動試玩驗證」，並開始以月費分級販售。音樂端則是版權戰線拉長（Udio 紀錄交付、韓國 AI 歌曲奪冠爭議），同時出現「創作者自己訓練、自己擁有模型」的路線。對台灣聲音創作者而言，可收費的機會在於：可驗證出處的個人模型、遊戲音訊 QA 自動化，以及以 agent 為主角的現場演出。",
+  "date": "2026-12-21",
+  "summary": "年末 agent 動態集中在「可交付的工作流程」：遊戲引擎與平台（Roblox、Ramen Aura）把 agent 直接嵌進開發管線，AI 音樂工具也從單次生成轉向能編輯、混音的 music agent。對聲音創作者而言，機會在於把 agent 當成可被演出、可被收費的協作者，而非只是生成器；台灣文策院與文博會則持續把 AI 議題帶進文化現場。",
   "trends": [
     {
-      "title": "遊戲開發 agent 開始分級收費",
-      "note": "Ramen 的 Aura 1.0 針對 Unity／Unreal，推出驗證 agent 與專案記憶，月費 10／40／200 美元，顯示工具型 agent 已有明確定價帶。",
-      "url": "https://gamesbeat.com/ramen-launches-aura-1-0-to-push-agentic-ai-in-game-development/"
-    },
-    {
-      "title": "「試玩 agent」成為新環節",
-      "note": "Roblox 推出規劃模式與 beta 版試玩 agent，可模擬玩家行為並對照設計意圖檢查遊戲，QA 正在被 agent 化。",
+      "title": "遊戲平台推 agentic 開發工具",
+      "note": "Roblox 推出讓 agent 協助建構遊戲流程的工具，平台級整合降低獨立團隊使用門檻。",
       "url": "https://www.pocketgamer.biz/roblox-launches-agentic-ai-tools-to-speed-up-game-development-workflows/"
     },
     {
-      "title": "作曲家自有模型路線",
-      "note": "Khaos 讓作曲家在自己電腦上用已清權作品訓練模型並擁有成果，市集分潤至少 90%，2027 開放。",
-      "url": "https://www.aimusicpreneur.com/ai-tools-news/khaos-composers-train-own-ai-music-model-90-percent-revenue/"
+      "title": "遊戲開發 agent 平台化：Ramen Aura 1.0",
+      "note": "新創把 agent 定位為遊戲團隊的生產管線，而非單點工具。",
+      "url": "https://gamesbeat.com/ramen-launches-aura-1-0-to-push-agentic-ai-in-game-development/"
     },
     {
-      "title": "AI 音樂版權與正當性爭議持續升溫",
-      "note": "Udio 需交付提示詞紀錄樣本、韓國 Suno 歌曲奪冠引發連署，另有標榜「只收人類」的平台將上線，出處證明的需求變大。",
-      "url": "https://www.aimusicpreneur.com/ai-music-industry/ai-music-briefing-issue-31-2026/"
+      "title": "AI 音樂工具走向 music agent",
+      "note": "Musicful 等服務推出可同時生成與編輯音訊的 agent，Soundverse 也持續整理全年出貨的工具與模型。",
+      "url": "https://www.soundverse.ai/blog/article/soundverse-2026-shipping-notes"
     },
     {
-      "title": "台灣把 AI 與文化創意列入戰略產業",
-      "note": "行政院長在 TTXC 成果報告中表示 AI 與文創屬 13 項戰略產業，並要求跨部會與地方擴大合作，文化科技補助與媒合仍是主要切入點。",
-      "url": "https://money.udn.com/money/story/7307/9844690"
+      "title": "創意產業的 agent 角色轉換",
+      "note": "Adobe 提出「創意 agent 時代」，人類角色往創意總監、策展與把關移動。",
+      "url": "https://blog.adobe.com/en/publish/2026/04/15/the-age-of-creative-agents-rise-creative-director"
     },
     {
-      "title": "企業端 agent 走向多 agent 協作",
-      "note": "Google Cloud 的 2026 趨勢報告指出 agent 將由單一助理轉為跨流程協作，對創作工作室意味著可把重複行政流程交給 agent 串接。",
-      "url": "https://blog.google/products/google-cloud/ai-business-trends-report-2026/"
+      "title": "台灣文化場域的 AI 對話",
+      "note": "文博會以「第零位元」主題討論 AI 無法取代的原創念頭，顯示政策端仍強調人類創意與 AI 並置。",
+      "url": "https://udn.com/news/story/6885/9614608"
     }
   ],
   "projects": [
     {
-      "name": "幽靈樂團：多 Agent 即興合奏劇場",
-      "pitch": "三到四個各有「性格」與記憶的音樂 agent 在台上互相聆聽、爭執與妥協，人類樂手只能用聲音介入，觀眾看到 agent 之間的對話即時投影。",
+      "name": "失物招領處：Agent 交換聲音記憶的展演裝置",
+      "pitch": "多個 agent 各自保管一批觀眾捐贈的現場錄音，彼此談判、交換、重組，觀眾在展場聽到它們「討價還價」後產生的新聲景。",
       "difficulty": 4,
-      "scale": "小型劇場／音樂節現場，1–2 人創作＋1 名工程",
-      "time": "4–6 個月",
-      "fit": "適合 C-LAB、TTXC 或國外 CTM／MUTEK 類徵件，也能投聲音藝術節",
-      "stack": "Max/MSP 或 SuperCollider、Python agent 框架、本地音訊分析（onset/pitch）、OSC、TouchDesigner 投影",
-      "mvp": "兩個 agent 透過 OSC 控制合成器，聽對方輸出決定下一句，15 分鐘可演出段落",
-      "expansion": "加入觀眾手機投票改變 agent 性格；巡演版與錄音專輯",
-      "monetization": "演出費、委託案、文化科技補助、現場錄音發行",
-      "risk": "延遲與當機風險高，需要可預錄的備援路徑；agent 行為過於隨機會讓作品失焦"
+      "scale": "2–3 人（聲音、程式、空間）",
+      "time": "3–4 個月",
+      "fit": "以 agent 為作品媒材，適合 C-LAB、Biennale College Musica 類徵件與國藝會數位藝術補助",
+      "stack": "LLM agent 框架、SuperCollider／Max、多聲道喇叭、樹莓派錄音站",
+      "mvp": "3 個 agent＋20 段錄音，在 4 聲道空間中即時重組",
+      "expansion": "巡迴各城市累積錄音庫、線上版可遠端捐聲",
+      "monetization": "展演委託費、補助、限量錄音作品發行",
+      "risk": "錄音授權與隱私、agent 對話不可控造成展演品質不穩"
     },
     {
-      "name": "徵件秘書：藝術家機會雷達＋申請書草擬 Agent",
-      "pitch": "每週掃描徵件與駐村，依作品集與條件自動排序，產生截止日曆並依各徵件格式草擬計畫書與預算表初稿。",
-      "difficulty": 2,
-      "scale": "個人到小團隊 SaaS",
-      "time": "6–8 週出 MVP",
-      "fit": "直接延伸現有雷達資料，台灣與華語藝術家缺乏此類在地化工具",
-      "stack": "Next.js＋Vercel、LLM API、既有 items.json 資料管線、Stripe 訂閱",
-      "mvp": "上傳作品集 PDF，回傳前 10 筆最適合機會與一份申請書大綱",
-      "expansion": "團體方案（藝術經紀、學校系所）、申請結果追蹤與通過率統計",
-      "monetization": "月費訂閱（例如每月 150–300 元）、單次申請書代寫包",
-      "risk": "徵件資訊正確性需人工複核；過度代寫可能被主辦方反感"
-    },
-    {
-      "name": "聽診器：遊戲音訊自動 QA Agent",
-      "pitch": "像 Roblox 的試玩 agent，但專注聲音：自動跑關卡、錄下混音，檢查漏播、音量爆表、重疊音效與響度規範，產出含時間碼的報告。",
-      "difficulty": 4,
-      "scale": "B2B 工具，鎖定獨立與中型工作室",
-      "time": "3–5 個月",
-      "fit": "結合聲音專業與遊戲業職缺所需的 Wwise／FMOD 技能，可作為作品集與收費工具雙用",
-      "stack": "Unity／Unreal 自動化測試、Wwise Profiler／FMOD API、Python 音訊分析（pyloudnorm、librosa）、LLM 產生報告",
-      "mvp": "Unity 範例專案中跑固定路徑，偵測響度超標與未觸發事件，輸出 HTML 報告",
-      "expansion": "接 CI 每晚檢查、平台響度規範預設（主機／手機）、多語配音同步檢查",
-      "monetization": "每專案授權或月費；音訊外包工作室的加值服務",
-      "risk": "引擎版本與中介軟體整合成本高；需取得工作室信任才能接觸專案"
-    },
-    {
-      "name": "回聲地圖：WebGPU 口述記憶聲景網站",
-      "pitch": "訪客對網頁說出一段地方記憶，agent 擷取地點、季節與情緒，生成可在瀏覽器漫遊的 3D 粒子聲景，所有記憶累積成共享城市地圖。",
+      "name": "發行前檢查員：AI 音樂揭露與 metadata 稽核 Agent",
+      "pitch": "上傳曲目與 credits，agent 檢查 AI 使用揭露、分潤比例、ISRC／詞曲 metadata 與各發行商規範，產出可修正清單。",
       "difficulty": 3,
-      "scale": "網頁互動作品＋展場版本",
-      "time": "2–3 個月",
-      "fit": "結合聲音與 creative coding，可投 Awwwards 類網站獎、地方文化局或博物館委託",
-      "stack": "Three.js WebGPU renderer、Web Audio API／Tone.js、語音辨識 API、LLM 結構化擷取、Supabase",
-      "mvp": "單一街區地圖，可錄 30 秒口述並生成對應的空間化聲音粒子",
-      "expansion": "多城市版本、展場大螢幕＋耳機導覽、匯出聲音明信片",
-      "monetization": "地方政府／博物館委託、展覽授權、品牌合作",
-      "risk": "使用者語音隱私與內容審核；WebGPU 在部分手機瀏覽器效能不穩"
+      "scale": "1–2 人",
+      "time": "6–8 週",
+      "fit": "直接收費工具，對應 AI 音樂版權訴訟與平台揭露規範收緊",
+      "stack": "Next.js、LLM 結構化輸出、發行商規範知識庫、Stripe",
+      "mvp": "支援 3 家發行平台規則的單曲檢查報告",
+      "expansion": "廠牌批次版、與 DAW 匯出整合、版權註冊代辦",
+      "monetization": "單次 NT$150／曲、廠牌月費方案",
+      "risk": "平台規則變動頻繁、法律責任需聲明免責"
     },
     {
-      "name": "我的聲音工坊：本機訓練個人音色模型並授權",
-      "pitch": "參考 Khaos 路線，為台灣作曲與聲音設計師提供本機訓練工具，生成帶出處紀錄的素材包，授權給遊戲、廣告與短影音。",
-      "difficulty": 5,
-      "scale": "平台型，需法務與技術夥伴",
-      "time": "6–12 個月",
-      "fit": "回應 AI 版權爭議與「可追溯出處」需求，可結合文化部 AI／文化科技政策申請補助",
-      "stack": "開源音訊生成模型微調（本機 GPU）、C2PA 出處標記、素材市集網站",
-      "mvp": "以自己 30 分鐘作品訓練小模型，產生 50 個帶出處 metadata 的音效／loop 並上架測試",
-      "expansion": "多創作者市集、遊戲引擎插件即時生成、授權分潤自動結算",
-      "monetization": "授權分潤、創作者訂閱、企業客製模型",
-      "risk": "模型品質與訓練成本；法規仍在變動，需律師審閱授權條款"
+      "name": "事件表產生器：從企劃書生成 Wwise 音效事件與佔位音",
+      "pitch": "讀取遊戲 GDD 與關卡表，agent 自動列出所需音效事件、命名規範、優先序，並以生成音效填入佔位音供早期試玩。",
+      "difficulty": 3,
+      "scale": "1–2 人",
+      "time": "2–3 個月",
+      "fit": "遊戲方向；呼應遊戲 agent 管線化趨勢與音訊職缺需求",
+      "stack": "Wwise Authoring API（WAAPI）、Python、LLM、音效生成模型",
+      "mvp": "輸入一份 GDD，輸出 Wwise 專案結構與 50 個佔位事件",
+      "expansion": "支援 FMOD、與 Unity／UE 自動綁定",
+      "monetization": "獨立團隊授權、外包音效工作室訂閱",
+      "risk": "WAAPI 版本相容、生成佔位音品質影響信任"
+    },
+    {
+      "name": "拍點森林：上傳音樂即生成 WebGPU 互動節奏網頁",
+      "pitch": "音樂人上傳單曲，agent 分析段落與拍點，生成可分享的 WebGPU 互動視覺／小型節奏遊戲頁面作為宣傳素材。",
+      "difficulty": 3,
+      "scale": "1–2 人",
+      "time": "6–10 週",
+      "fit": "網頁互動方向，可投 Awwwards 類競賽並服務獨立音樂人宣傳",
+      "stack": "WebGPU（three.js TSL）、Web Audio、Essentia.js、LLM 參數生成",
+      "mvp": "3 種視覺模板＋自動拍點對位",
+      "expansion": "Spotify Canvas／短影音匯出、品牌客製",
+      "monetization": "每首 NT$500–1,500 生成費、客製案",
+      "risk": "行動裝置 WebGPU 相容性、模板同質化"
+    },
+    {
+      "name": "副駕手：Strudel live coding 協作 Agent",
+      "pitch": "在 live coding 演出中，agent 監聽現場音訊與程式碼，提出下一段變奏或接手一條聲部，演出者可接受、改寫或拒絕。",
+      "difficulty": 4,
+      "scale": "1–2 人",
+      "time": "2–3 個月",
+      "fit": "結合 live coding 社群與 Biennale College Musica 的 AI 表演方向，可做演出也可做工作坊",
+      "stack": "Strudel／TidalCycles、Web Audio、LLM 低延遲推論、WebSocket",
+      "mvp": "可在 Strudel 編輯器中以快捷鍵呼叫 agent 產生下一段 pattern",
+      "expansion": "多人 algorave 共演、教學模式",
+      "monetization": "演出費、工作坊收費、開源加贊助",
+      "risk": "推論延遲影響即時性、演出者對 AI 介入的接受度"
     }
   ]
 }
