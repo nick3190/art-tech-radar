@@ -3027,5 +3027,338 @@
     ],
     "added": "2026-12-21",
     "status": "verify"
+  },
+  {
+    "id": "rs-ren-air-2027",
+    "category": "residency",
+    "fields": [
+      "art",
+      "newmedia"
+    ],
+    "title": "ren AiR 數位駐村計畫",
+    "org": "ren",
+    "place": "線上／國際",
+    "deadline": "2026-12-31",
+    "summary": "以「數位駐村」形式記錄創作過程的駐村計畫，總獎金 US$36,000，四名大獎各獲 $5,000 執行專案。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/ren-air--artist-in-residence-program",
+    "source": "ArtRabbit",
+    "tags": [
+      "線上駐村",
+      "獎金",
+      "國際"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "oc-futuretense-awards-4",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "title": "FutureTense Awards 第四屆（主題：夢境 Oneiric）",
+    "org": "FutureTense",
+    "place": "亞洲／線上",
+    "deadline": "2026-12-31",
+    "summary": "給 30 歲以下、在亞洲工作的新媒體藝術家，獎金最高 HKD 15,000 並有展出機會，台灣創作者可留意。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/futuretense-awards-4th-edition",
+    "source": "ArtRabbit",
+    "tags": [
+      "新媒體",
+      "亞洲",
+      "青年獎項"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "rs-koinono-rebuilt-for-flight-2027",
+    "category": "residency",
+    "fields": [
+      "art"
+    ],
+    "title": "Rebuilt for Flight 鴿舍駐村 2027",
+    "org": "KOINONO",
+    "place": "希臘蒂諾斯島",
+    "start": "2027-10-01",
+    "end": "2027-10-31",
+    "deadline": "2026-12-30",
+    "summary": "2027 年 10 月為期 20 天的駐村，最多 12 件作品在島上傳統鴿舍中發展；不收藝術家費用，銷售淨額五五分帳。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2026/december/rebuilt-for-flight-artist-residency-2027",
+    "source": "ArtRabbit",
+    "tags": [
+      "場域特定",
+      "希臘",
+      "免費駐村"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "oc-va-portals-2027",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "web",
+      "game"
+    ],
+    "title": "V&A PORTALS 2027 數位青年創作群",
+    "org": "V&A",
+    "place": "英國",
+    "deadline": "2027-01-05",
+    "summary": "免費的數位創作培育計畫，招收 18–26 歲、居英的藝術家、設計師、表演者與技術人，結業於 V&A 發表。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/join-the-vas-portals-2027-cohort",
+    "source": "ArtRabbit",
+    "tags": [
+      "培育計畫",
+      "青年",
+      "英國限定"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "oc-creative-crawley-participatory-game",
+    "category": "opencall",
+    "fields": [
+      "game",
+      "art"
+    ],
+    "title": "Creative Crawley 大型參與式遊戲委託",
+    "org": "Creative Crawley",
+    "place": "英國克勞利",
+    "deadline": "2027-01-06",
+    "summary": "徵求藝術家與在地居民共同設計並製作一款大型參與式遊戲，藝術家費 £5,000。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/artist-callout-large-scale-participatory-game",
+    "source": "ArtRabbit",
+    "tags": [
+      "委託案",
+      "參與式",
+      "遊戲設計"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "rs-arteles-back-to-basics-2027",
+    "category": "residency",
+    "fields": [
+      "art",
+      "music"
+    ],
+    "title": "Arteles「Back to Basics」2027 夏季主題駐村",
+    "org": "Arteles Creative Center",
+    "place": "芬蘭",
+    "deadline": "2027-01-07",
+    "summary": "芬蘭鄉間的主題駐村，開放藝術家、作家與各類創作者，提供獨立住宿、工作室與桑拿。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/back-to-basics-thematic-residency-programme-in-finland-for-summer-2027",
+    "source": "ArtRabbit",
+    "tags": [
+      "北歐",
+      "主題駐村",
+      "跨領域"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "oc-hari-art-prize-hk-2027",
+    "category": "opencall",
+    "fields": [
+      "art"
+    ],
+    "title": "Hari Art Prize 香港 2027",
+    "org": "A Space for Art",
+    "place": "香港",
+    "deadline": "2027-01-15",
+    "summary": "第四屆，開放任何階段、任何媒材的香港在地藝術家；截止日來自列表摘要，請再確認。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/january/the-hari-art-prize-hong-kong-2027",
+    "source": "ArtRabbit",
+    "tags": [
+      "香港",
+      "藝術獎",
+      "不限媒材"
+    ],
+    "added": "2026-12-25",
+    "status": "verify"
+  },
+  {
+    "id": "oc-viewpoint-video-art-2027",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "art"
+    ],
+    "title": "VIEW:POINT 國際錄像藝術徵件（U:TOPOS 雙年展）",
+    "org": "U:TOPOS Biennale",
+    "place": "法國阿瓦隆",
+    "deadline": "2027-03-15",
+    "summary": "免費徵求針對特定地點的錄像作品，對象為具遷徙經驗的藝術家；資訊來自列表摘要，待確認。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/march/viewpoint-international-video-art-open-call",
+    "source": "ArtRabbit",
+    "tags": [
+      "錄像",
+      "雙年展",
+      "免報名費"
+    ],
+    "added": "2026-12-25",
+    "status": "verify"
+  },
+  {
+    "id": "oc-white-rabbit-helsinki-2027-28",
+    "category": "opencall",
+    "fields": [
+      "art",
+      "newmedia",
+      "music"
+    ],
+    "title": "White Rabbit Gallery 赫爾辛基 2027–2028 展覽徵件",
+    "org": "White Rabbit Gallery",
+    "place": "芬蘭赫爾辛基",
+    "deadline": "2027-05-31",
+    "summary": "以作品集申請 2027–28 年度展期，媒材含新媒體與音樂；不收場租，畫廊負責宣傳、開閉幕與值班。",
+    "url": "https://www.artrabbit.com/artist-opportunities/2027/may/exhibit-in-helsinki-white-rabbit-gallery-programme-20272028",
+    "source": "ArtRabbit",
+    "tags": [
+      "展覽機會",
+      "免場租",
+      "北歐"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "rs-kala-media-arts-fellowship-2027",
+    "category": "residency",
+    "fields": [
+      "sound",
+      "newmedia",
+      "art"
+    ],
+    "title": "Kala 媒體藝術 Fellowship 2027–28",
+    "org": "Kala Art Institute",
+    "place": "美國柏克萊",
+    "start": "2027-07-01",
+    "end": "2028-06-30",
+    "deadline": "2027-04-01",
+    "summary": "給錄像、聲音、動畫、表演電影與媒體裝置創作者的駐地 Fellowship，計畫期 2027 年 7 月至 2028 年 6 月；2027/1/1 開放申請。",
+    "url": "https://www.kala.org/residencies/kalas-media-arts-artist-residence-exhibition-award/",
+    "source": "Kala Art Institute",
+    "tags": [
+      "聲音",
+      "媒體藝術",
+      "美國"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "oc-prix-ars-electronica-2027",
+    "category": "opencall",
+    "fields": [
+      "newmedia",
+      "sound",
+      "ai"
+    ],
+    "title": "Prix Ars Electronica 2027（2027 年 1 月開放）",
+    "org": "Ars Electronica",
+    "place": "奧地利林茲",
+    "summary": "新媒體藝術最重要的獎項之一，官方公告 2027 年 1 月開始收件，截止日尚未公布。",
+    "url": "https://ars.electronica.art/de/prix-ars-electronica-2027/",
+    "source": "Ars Electronica",
+    "tags": [
+      "國際大獎",
+      "新媒體",
+      "即將開放"
+    ],
+    "added": "2026-12-25",
+    "status": "verify"
+  },
+  {
+    "id": "in-chrome-webgpu-157-160",
+    "category": "industry",
+    "fields": [
+      "web"
+    ],
+    "title": "Chrome WebGPU 157–160 更新：64 位元 atomic min/max",
+    "org": "Google Chrome",
+    "place": "線上",
+    "start": "2026-12-15",
+    "summary": "新增 atomic<vec2u> 的 64 位元無號 atomic min/max，可用於軟體光柵化的 visibility buffer；並加入強制 OpenGL ES 相容模式的測試旗標。",
+    "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+    "source": "Chrome for Developers",
+    "tags": [
+      "WebGPU",
+      "WGSL",
+      "瀏覽器"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "in-gamemaker-layoffs-dec-2026",
+    "category": "industry",
+    "fields": [
+      "game"
+    ],
+    "title": "GameMaker 裁員並重整商業模式",
+    "org": "Opera / YoYo Games",
+    "place": "國際",
+    "start": "2026-12-17",
+    "summary": "GameMaker 負責人宣布裁員、調整商業模式以求永續，規模未公開；先前已裁撤外部約聘人員，獨立開發者需留意引擎授權變動。",
+    "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+    "source": "PC Gamer",
+    "tags": [
+      "遊戲引擎",
+      "裁員",
+      "獨立遊戲"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "in-tw-publishers-ai-corpus-policy",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "art"
+    ],
+    "title": "出版人呼籲 AI 時代出版政策，批數發部無償徵 AI 語料",
+    "org": "文化部／數位發展部",
+    "place": "台灣",
+    "start": "2026-12-21",
+    "summary": "資深出版人向文化部提出 AI 時代出版政策建言，並批評政府無償取得 AI 訓練語料；文化部回應將持續精進。版權議題同樣牽動音樂與聲音創作者。",
+    "url": "https://www.cna.com.tw/news/acul/202612210146.aspx",
+    "source": "中央社",
+    "tags": [
+      "AI 版權",
+      "語料",
+      "台灣政策"
+    ],
+    "added": "2026-12-25",
+    "status": "open"
+  },
+  {
+    "id": "in-beeble-agent",
+    "category": "industry",
+    "fields": [
+      "ai",
+      "newmedia"
+    ],
+    "title": "Beeble 推出影像後製 AI Agent",
+    "org": "Beeble",
+    "place": "國際",
+    "start": "2026-12-18",
+    "summary": "Newsshooter 12/18 報導 AI 重打光工具 Beeble 推出「Beeble Agent」，是影像創作工具走向 agent 化的又一例；功能細節待確認。",
+    "url": "https://www.newsshooter.com/2026/12/18/beeble-agent/",
+    "source": "Newsshooter",
+    "tags": [
+      "AI Agent",
+      "VFX",
+      "影像工具"
+    ],
+    "added": "2026-12-25",
+    "status": "verify"
   }
 ]
